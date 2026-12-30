@@ -4,11 +4,11 @@
   <meta charset="utf-8">
   <title>SAT practice exams | Brandon Washington</title>
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Finds patterns in SAT practice exams and builds new ones.">
+  <meta name="description" content="Finds the blueprint behind SAT practice exams and builds new ones.">
   <link rel="canonical" href="https://brandonnassir.github.io/projects/sat-practice-exams.html">
   <meta property="og:type" content="website">
   <meta property="og:title" content="SAT practice exams | Brandon Washington">
-  <meta property="og:description" content="Finds patterns in SAT practice exams and builds new ones.">
+  <meta property="og:description" content="Finds the blueprint behind SAT practice exams and builds new ones.">
   <meta property="og:url" content="https://brandonnassir.github.io/projects/sat-practice-exams.html">
   <meta property="og:image" content="https://brandonnassir.github.io/assets/img/share.png">
   <meta property="og:image:alt" content="Brandon Nassir Washington, data analyst and AI builder, beside a Stratego board">
@@ -41,26 +41,101 @@
     <div class="title-text">
       <a class="back" href="../index.html#projects">All projects</a>
       <h1>SAT practice exams</h1>
-      <p class="lede">Finds patterns in SAT practice exams and builds new ones.</p>
+      <p class="lede">Official SAT practice exams follow a blueprint. This project finds it, then builds new exams that follow it too.</p>
       <div class="row">
         <a class="btn" href="https://spiffy-zuccutto-9f6d72.netlify.app">Open the exam tool</a>
       </div>
     </div>
     <div class="pic">
-      <img src="../assets/img/sat-practice-exams.webp" alt="A heatmap of three SAT modules, with one bar for each of the 27 questions" width="880" height="560">
+      <img src="../assets/img/sat-practice-exams.webp" alt="Three rows of bars, one for each math question in the first part of the SAT and in the harder and easier versions of the second. They turn from blue to orange as the questions get harder." width="880" height="560">
     </div>
   </section>
 
   <dl class="facts">
-    <div><dt>Built with</dt><dd>Python, integer programming, React</dd></div>
-    <div><dt>When</dt><dd>December 2025</dd></div>
+    <div><dt>Built with</dt><dd>Python, React, the HiGHS solver</dd></div>
+    <div><dt>Data</dt><dd>Seven official practice exams and a bank of about 2,500 questions</dd></div>
+    <div><dt>When</dt><dd>December 2025, rebuilt December 2026</dd></div>
   </dl>
 
   <article class="story">
     <section>
+      <h2>The problem</h2>
+      <div>
+        <p>Official practice exams for the digital SAT aren’t random sets of questions. What rules do they follow? And could a program build new exams that follow them too?</p>
+      </div>
+    </section>
+    <section>
       <h2>What I built</h2>
       <div>
-        <p>Official practice exams follow a consistent blueprint: the same skills and difficulty levels show up in predictable places. I measured that blueprint. Then I used integer programming, a way to find the best combination under a list of rules, to build new exams that follow it. A web app shows each exam and saves it as a PDF.</p>
+        <p>A website with two parts. A dashboard shows how seven official exams are put together: how hard each question is, what it tests and where it sits. A generator builds a new math test, reading and writing test, or both. It shows the test question by question or saves it as a PDF.</p>
+        <p>Choosing the questions is an integer programming problem: find the best combination that follows a list of rules. I measured the rules from the real exams, such as how many questions of each topic and difficulty each part can have. A solver then picks from about 2,500 questions, and every finished test is checked against every rule before it’s shown.</p>
+        <p>The first version, from December 2025, needed a server and a database. In December 2026 it was rebuilt to run entirely in the browser.</p>
+      </div>
+    </section>
+    <section>
+      <h2>What came of it</h2>
+      <div>
+        <p>The exams do follow a blueprint. Each section has two parts, and how you do on the first decides whether the second is harder or easier. The difficulty climbs in much the same way on every exam.</p>
+        <figure class="chart difficulty">
+          <h3>How hard each math question is, averaged over the seven exams</h3>
+          <div role="img" aria-label="In the first part, questions go from easy to hard, and the last few are hard. In the harder second part, almost every question from number 11 on is hard. In the easier second part, the questions stay easy for about the first 13.">
+          <p>First part</p>
+          <div class="cells"><i style="--c: #99C0E8"></i><i style="--c: #88B7E9"></i><i style="--c: #ABC9E8"></i><i style="--c: #88B7E9"></i><i style="--c: #BCD3E7"></i><i style="--c: #BCD3E7"></i><i style="--c: #CEDCE7"></i><i style="--c: #F1EEE6"></i><i style="--c: #F1EEE6"></i><i style="--c: #F1EEE6"></i><i style="--c: #F1EEE6"></i><i style="--c: #F1EEE6"></i><i style="--c: #F1EEE6"></i><i style="--c: #F5CDBA"></i><i style="--c: #F5CDBA"></i><i style="--c: #F5CDBA"></i><i style="--c: #F5CDBA"></i><i style="--c: #FB9B79"></i><i style="--c: #FF7A4D"></i><i style="--c: #FD8B63"></i><i style="--c: #FF7A4D"></i><i style="--c: #FF7A4D"></i></div>
+          <p>Second part, harder version</p>
+          <div class="cells"><i style="--c: #99C0E8"></i><i style="--c: #DFE5E6"></i><i style="--c: #F1EEE6"></i><i style="--c: #F1EEE6"></i><i style="--c: #DFE5E6"></i><i style="--c: #F3DDD0"></i><i style="--c: #F3DDD0"></i><i style="--c: #F9AC8F"></i><i style="--c: #F9AC8F"></i><i style="--c: #FD8B63"></i><i style="--c: #FF7A4D"></i><i style="--c: #FF7A4D"></i><i style="--c: #FF7A4D"></i><i style="--c: #FF7A4D"></i><i style="--c: #FF7A4D"></i><i style="--c: #FF7A4D"></i><i style="--c: #FB9B79"></i><i style="--c: #FF7A4D"></i><i style="--c: #FF7A4D"></i><i style="--c: #FF7A4D"></i><i style="--c: #FF7A4D"></i><i style="--c: #FF7A4D"></i></div>
+          <p>Second part, easier version</p>
+          <div class="cells"><i style="--c: #88B7E9"></i><i style="--c: #ABC9E8"></i><i style="--c: #76AEE9"></i><i style="--c: #99C0E8"></i><i style="--c: #88B7E9"></i><i style="--c: #99C0E8"></i><i style="--c: #88B7E9"></i><i style="--c: #ABC9E8"></i><i style="--c: #99C0E8"></i><i style="--c: #99C0E8"></i><i style="--c: #99C0E8"></i><i style="--c: #76AEE9"></i><i style="--c: #88B7E9"></i><i style="--c: #DFE5E6"></i><i style="--c: #88B7E9"></i><i style="--c: #F1EEE6"></i><i style="--c: #DFE5E6"></i><i style="--c: #CEDCE7"></i><i style="--c: #F5CDBA"></i><i style="--c: #F7BCA4"></i><i style="--c: #F3DDD0"></i><i style="--c: #F7BCA4"></i></div>
+          <div class="ends"><span>Question 1</span><span>Question 22</span></div>
+          <div class="key"><span>Easy</span><i></i><span>Hard</span></div>
+          </div>
+          <details class="numbers">
+            <summary>See the numbers</summary>
+            <div class="scroll" tabindex="0" role="region" aria-label="Average difficulty of each question">
+            <table>
+              <thead><tr><th scope="col">Question</th><th scope="col">First part</th><th scope="col">Second part, harder</th><th scope="col">Second part, easier</th></tr></thead>
+              <tbody>
+              <tr><th scope="row">1</th><td>1.3</td><td>1.3</td><td>1.1</td></tr>
+              <tr><th scope="row">2</th><td>1.1</td><td>1.9</td><td>1.4</td></tr>
+              <tr><th scope="row">3</th><td>1.4</td><td>2.0</td><td>1.0</td></tr>
+              <tr><th scope="row">4</th><td>1.1</td><td>2.0</td><td>1.3</td></tr>
+              <tr><th scope="row">5</th><td>1.6</td><td>1.9</td><td>1.1</td></tr>
+              <tr><th scope="row">6</th><td>1.6</td><td>2.1</td><td>1.3</td></tr>
+              <tr><th scope="row">7</th><td>1.7</td><td>2.1</td><td>1.1</td></tr>
+              <tr><th scope="row">8</th><td>2.0</td><td>2.6</td><td>1.4</td></tr>
+              <tr><th scope="row">9</th><td>2.0</td><td>2.6</td><td>1.3</td></tr>
+              <tr><th scope="row">10</th><td>2.0</td><td>2.9</td><td>1.3</td></tr>
+              <tr><th scope="row">11</th><td>2.0</td><td>3.0</td><td>1.3</td></tr>
+              <tr><th scope="row">12</th><td>2.0</td><td>3.0</td><td>1.0</td></tr>
+              <tr><th scope="row">13</th><td>2.0</td><td>3.0</td><td>1.1</td></tr>
+              <tr><th scope="row">14</th><td>2.3</td><td>3.0</td><td>1.9</td></tr>
+              <tr><th scope="row">15</th><td>2.3</td><td>3.0</td><td>1.1</td></tr>
+              <tr><th scope="row">16</th><td>2.3</td><td>3.0</td><td>2.0</td></tr>
+              <tr><th scope="row">17</th><td>2.3</td><td>2.7</td><td>1.9</td></tr>
+              <tr><th scope="row">18</th><td>2.7</td><td>3.0</td><td>1.7</td></tr>
+              <tr><th scope="row">19</th><td>3.0</td><td>3.0</td><td>2.3</td></tr>
+              <tr><th scope="row">20</th><td>2.9</td><td>3.0</td><td>2.4</td></tr>
+              <tr><th scope="row">21</th><td>3.0</td><td>3.0</td><td>2.1</td></tr>
+              <tr><th scope="row">22</th><td>3.0</td><td>3.0</td><td>2.4</td></tr>
+              </tbody>
+            </table>
+            </div>
+            <p class="small">1 is easy, 2 is medium and 3 is hard.</p>
+          </details>
+        </figure>
+        <p>In the harder second part, questions 11 to 16 were rated hard on all seven exams. Reading and writing is just as regular: every part covers its four topics in the same order.</p>
+        <p>The generator follows the same rules, and it doesn’t keep giving you the same test.</p>
+        <ul class="stats">
+          <li><strong>120</strong> New tests built as a check. Every one followed every rule</li>
+          <li><strong>6%</strong> The share of questions any two of those tests had in common, on average</li>
+          <li><strong>2 sec</strong> About how long it takes to build a complete test in the browser</li>
+        </ul>
+      </div>
+    </section>
+    <section>
+      <h2>What it can’t do yet</h2>
+      <div>
+        <p>There’s no answer key. Questions that need a figure are left out too, because the pictures were never saved.</p>
+        <p class="small">SAT is a trademark of the College Board, which isn’t part of this project. The practice questions belong to the College Board.</p>
       </div>
     </section>
   </article>
