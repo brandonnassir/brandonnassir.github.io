@@ -31,6 +31,7 @@
   <nav aria-label="Main">
     <a href="#projects">Projects</a>
     <a href="#about">About</a>
+    <a href="resume/brandon-washington-resume.pdf">Resume</a>
     <a href="#contact">Contact</a>
   </nav>
 </header>
@@ -64,7 +65,7 @@
 <h2 class="section-title">Projects</h2>
 <div class="squares">
 
-<a class="tile lead" href="projects/stratego.html">
+<a class="tile lead half" href="projects/stratego.html">
   <div class="text">
     <h3>Stratego AI</h3>
     <p>An AI for a board game where you can’t see your opponent’s pieces. It learns by playing itself, on one Mac mini.</p>
@@ -72,48 +73,52 @@
     <div class="foot"><span>See how it works</span><span>PyTorch</span></div>
   </div>
   <div class="pic">
-    <svg class="board-view" viewBox="0 0 800 480" preserveAspectRatio="xMidYMid slice" role="img" aria-label="The board as the orange player sees it. Orange pieces show their ranks, and most blue pieces show a question mark.">
-    <rect width="800" height="480" fill="#1d5443"/>
+    <svg class="board-view" viewBox="0 0 400 480" preserveAspectRatio="xMidYMid slice" role="img" aria-label="The board as the orange player sees it. Orange pieces show their ranks, and most blue pieces show a question mark.">
+    <rect width="400" height="480" fill="#1d5443"/>
     <rect x="160" y="240" width="80" height="80" fill="#0a4f6b"/>
     <rect x="240" y="240" width="80" height="80" fill="#0a4f6b"/>
-    <rect x="480" y="240" width="80" height="80" fill="#0a4f6b"/>
-    <rect x="560" y="240" width="80" height="80" fill="#0a4f6b"/>
     <rect x="160" y="160" width="80" height="80" fill="#0a4f6b"/>
     <rect x="240" y="160" width="80" height="80" fill="#0a4f6b"/>
-    <rect x="480" y="160" width="80" height="80" fill="#0a4f6b"/>
-    <rect x="560" y="160" width="80" height="80" fill="#0a4f6b"/>
-    <path d="M0 0V480M80 0V480M160 0V480M240 0V480M320 0V480M400 0V480M480 0V480M560 0V480M640 0V480M720 0V480M800 0V480M0 0H800M0 80H800M0 160H800M0 240H800M0 320H800M0 400H800M0 480H800" stroke="#2c6a56"/>
-    <g class="rival" transform="translate(0 0)"><rect class="edge" x="10" y="13" width="60" height="60" rx="14"/><rect x="10" y="8" width="60" height="60" rx="14"/><text x="40" y="49">3</text></g>
-    <g class="rival" transform="translate(80 0)"><rect class="edge" x="10" y="13" width="60" height="60" rx="14"/><rect x="10" y="8" width="60" height="60" rx="14"/><text class="unknown" x="40" y="49">?</text><text class="true-rank" x="40" y="49">B</text></g>
-    <g class="rival" transform="translate(160 0)"><rect class="edge" x="10" y="13" width="60" height="60" rx="14"/><rect x="10" y="8" width="60" height="60" rx="14"/><text class="unknown" x="40" y="49">?</text><text class="true-rank" x="40" y="49">2</text></g>
-    <g class="rival" transform="translate(240 0)"><rect class="edge" x="10" y="13" width="60" height="60" rx="14"/><rect x="10" y="8" width="60" height="60" rx="14"/><text class="unknown" x="40" y="49">?</text><text class="true-rank" x="40" y="49">3</text></g>
-    <g class="rival" transform="translate(320 0)"><rect class="edge" x="10" y="13" width="60" height="60" rx="14"/><rect x="10" y="8" width="60" height="60" rx="14"/><text class="unknown" x="40" y="49">?</text><text class="true-rank" x="40" y="49">2</text></g>
-    <g class="rival" transform="translate(400 0)"><rect class="edge" x="10" y="13" width="60" height="60" rx="14"/><rect x="10" y="8" width="60" height="60" rx="14"/><text x="40" y="49">3</text></g>
-    <g class="rival" transform="translate(480 0)"><rect class="edge" x="10" y="13" width="60" height="60" rx="14"/><rect x="10" y="8" width="60" height="60" rx="14"/><text class="unknown" x="40" y="49">?</text><text class="true-rank" x="40" y="49">4</text></g>
-    <g class="rival" transform="translate(640 0)"><rect class="edge" x="10" y="13" width="60" height="60" rx="14"/><rect x="10" y="8" width="60" height="60" rx="14"/><text class="unknown" x="40" y="49">?</text><text class="true-rank" x="40" y="49">8</text></g>
-    <g class="rival" transform="translate(160 80)"><rect class="edge" x="10" y="13" width="60" height="60" rx="14"/><rect x="10" y="8" width="60" height="60" rx="14"/><text class="unknown" x="40" y="49">?</text><text class="true-rank" x="40" y="49">8</text></g>
-    <g class="rival" transform="translate(240 80)"><rect class="edge" x="10" y="13" width="60" height="60" rx="14"/><rect x="10" y="8" width="60" height="60" rx="14"/><text class="unknown" x="40" y="49">?</text><text class="true-rank" x="40" y="49">6</text></g>
-    <g class="rival" transform="translate(400 80)"><rect class="edge" x="10" y="13" width="60" height="60" rx="14"/><rect x="10" y="8" width="60" height="60" rx="14"/><text class="unknown" x="40" y="49">?</text><text class="true-rank" x="40" y="49">4</text></g>
-    <g class="rival" transform="translate(480 80)"><rect class="edge" x="10" y="13" width="60" height="60" rx="14"/><rect x="10" y="8" width="60" height="60" rx="14"/><text class="unknown" x="40" y="49">?</text><text class="true-rank" x="40" y="49">4</text></g>
-    <g class="rival" transform="translate(640 80)"><rect class="edge" x="10" y="13" width="60" height="60" rx="14"/><rect x="10" y="8" width="60" height="60" rx="14"/><text class="unknown" x="40" y="49">?</text><text class="true-rank" x="40" y="49">S</text></g>
-    <g class="own" transform="translate(320 160)"><rect class="edge" x="10" y="13" width="60" height="60" rx="14"/><rect x="10" y="8" width="60" height="60" rx="14"/><text x="40" y="49">6</text></g>
-    <g class="own" transform="translate(80 240)"><rect class="edge" x="10" y="13" width="60" height="60" rx="14"/><rect x="10" y="8" width="60" height="60" rx="14"/><text x="40" y="49">3</text></g>
-    <g class="own" transform="translate(320 240)"><rect class="edge" x="10" y="13" width="60" height="60" rx="14"/><rect x="10" y="8" width="60" height="60" rx="14"/><text x="40" y="49">7</text></g>
-    <g class="own" transform="translate(80 320)"><rect class="edge" x="10" y="13" width="60" height="60" rx="14"/><rect x="10" y="8" width="60" height="60" rx="14"/><text x="40" y="49">5</text></g>
-    <g class="own" transform="translate(160 320)"><rect class="edge" x="10" y="13" width="60" height="60" rx="14"/><rect x="10" y="8" width="60" height="60" rx="14"/><text x="40" y="49">2</text></g>
-    <g class="own" transform="translate(240 320)"><rect class="edge" x="10" y="13" width="60" height="60" rx="14"/><rect x="10" y="8" width="60" height="60" rx="14"/><text x="40" y="49">4</text></g>
-    <g class="own" transform="translate(320 320)"><rect class="edge" x="10" y="13" width="60" height="60" rx="14"/><rect x="10" y="8" width="60" height="60" rx="14"/><text x="40" y="49">7</text></g>
-    <g class="own" transform="translate(400 320)"><rect class="edge" x="10" y="13" width="60" height="60" rx="14"/><rect x="10" y="8" width="60" height="60" rx="14"/><text x="40" y="49">4</text></g>
-    <g class="own" transform="translate(480 320)"><rect class="edge" x="10" y="13" width="60" height="60" rx="14"/><rect x="10" y="8" width="60" height="60" rx="14"/><text x="40" y="49">7</text></g>
-    <g class="own" transform="translate(560 320)"><rect class="edge" x="10" y="13" width="60" height="60" rx="14"/><rect x="10" y="8" width="60" height="60" rx="14"/><text x="40" y="49">5</text></g>
-    <g class="rival" transform="translate(640 320)"><rect class="edge" x="10" y="13" width="60" height="60" rx="14"/><rect x="10" y="8" width="60" height="60" rx="14"/><text x="40" y="49">4</text></g>
-    <g class="own" transform="translate(160 400)"><rect class="edge" x="10" y="13" width="60" height="60" rx="14"/><rect x="10" y="8" width="60" height="60" rx="14"/><text x="40" y="49">3</text></g>
-    <g class="own" transform="translate(240 400)"><rect class="edge" x="10" y="13" width="60" height="60" rx="14"/><rect x="10" y="8" width="60" height="60" rx="14"/><text x="40" y="49">3</text></g>
-    <g class="own" transform="translate(400 400)"><rect class="edge" x="10" y="13" width="60" height="60" rx="14"/><rect x="10" y="8" width="60" height="60" rx="14"/><text x="40" y="49">2</text></g>
-    <g class="own" transform="translate(480 400)"><rect class="edge" x="10" y="13" width="60" height="60" rx="14"/><rect x="10" y="8" width="60" height="60" rx="14"/><text x="40" y="49">8</text></g>
-    <g class="own" transform="translate(560 400)"><rect class="edge" x="10" y="13" width="60" height="60" rx="14"/><rect x="10" y="8" width="60" height="60" rx="14"/><text x="40" y="49">B</text></g>
-    <g class="own" transform="translate(640 400)"><rect class="edge" x="10" y="13" width="60" height="60" rx="14"/><rect x="10" y="8" width="60" height="60" rx="14"/><text x="40" y="49">B</text></g>
+    <path d="M0 0V480M80 0V480M160 0V480M240 0V480M320 0V480M400 0V480M0 0H400M0 80H400M0 160H400M0 240H400M0 320H400M0 400H400M0 480H400" stroke="#2c6a56"/>
+    <g class="rival" transform="translate(0 0)"><rect class="edge" x="10" y="13" width="60" height="60" rx="14"/><rect x="10" y="8" width="60" height="60" rx="14"/><text class="unknown" x="40" y="49">?</text><text class="true-rank" x="40" y="49">2</text></g>
+    <g class="rival" transform="translate(80 0)"><rect class="edge" x="10" y="13" width="60" height="60" rx="14"/><rect x="10" y="8" width="60" height="60" rx="14"/><text x="40" y="49">3</text></g>
+    <g class="rival" transform="translate(160 0)"><rect class="edge" x="10" y="13" width="60" height="60" rx="14"/><rect x="10" y="8" width="60" height="60" rx="14"/><text class="unknown" x="40" y="49">?</text><text class="true-rank" x="40" y="49">4</text></g>
+    <g class="rival" transform="translate(320 0)"><rect class="edge" x="10" y="13" width="60" height="60" rx="14"/><rect x="10" y="8" width="60" height="60" rx="14"/><text class="unknown" x="40" y="49">?</text><text class="true-rank" x="40" y="49">8</text></g>
+    <g class="rival" transform="translate(80 80)"><rect class="edge" x="10" y="13" width="60" height="60" rx="14"/><rect x="10" y="8" width="60" height="60" rx="14"/><text class="unknown" x="40" y="49">?</text><text class="true-rank" x="40" y="49">4</text></g>
+    <g class="rival" transform="translate(160 80)"><rect class="edge" x="10" y="13" width="60" height="60" rx="14"/><rect x="10" y="8" width="60" height="60" rx="14"/><text class="unknown" x="40" y="49">?</text><text class="true-rank" x="40" y="49">4</text></g>
+    <g class="rival" transform="translate(320 80)"><rect class="edge" x="10" y="13" width="60" height="60" rx="14"/><rect x="10" y="8" width="60" height="60" rx="14"/><text class="unknown" x="40" y="49">?</text><text class="true-rank" x="40" y="49">S</text></g>
+    <g class="own" transform="translate(0 160)"><rect class="edge" x="10" y="13" width="60" height="60" rx="14"/><rect x="10" y="8" width="60" height="60" rx="14"/><text x="40" y="49">6</text></g>
+    <g class="own" transform="translate(0 240)"><rect class="edge" x="10" y="13" width="60" height="60" rx="14"/><rect x="10" y="8" width="60" height="60" rx="14"/><text x="40" y="49">7</text></g>
+    <g class="own" transform="translate(0 320)"><rect class="edge" x="10" y="13" width="60" height="60" rx="14"/><rect x="10" y="8" width="60" height="60" rx="14"/><text x="40" y="49">7</text></g>
+    <g class="own" transform="translate(80 320)"><rect class="edge" x="10" y="13" width="60" height="60" rx="14"/><rect x="10" y="8" width="60" height="60" rx="14"/><text x="40" y="49">4</text></g>
+    <g class="own" transform="translate(160 320)"><rect class="edge" x="10" y="13" width="60" height="60" rx="14"/><rect x="10" y="8" width="60" height="60" rx="14"/><text x="40" y="49">7</text></g>
+    <g class="own" transform="translate(240 320)"><rect class="edge" x="10" y="13" width="60" height="60" rx="14"/><rect x="10" y="8" width="60" height="60" rx="14"/><text x="40" y="49">5</text></g>
+    <g class="rival" transform="translate(320 320)"><rect class="edge" x="10" y="13" width="60" height="60" rx="14"/><rect x="10" y="8" width="60" height="60" rx="14"/><text x="40" y="49">4</text></g>
+    <g class="own" transform="translate(80 400)"><rect class="edge" x="10" y="13" width="60" height="60" rx="14"/><rect x="10" y="8" width="60" height="60" rx="14"/><text x="40" y="49">2</text></g>
+    <g class="own" transform="translate(160 400)"><rect class="edge" x="10" y="13" width="60" height="60" rx="14"/><rect x="10" y="8" width="60" height="60" rx="14"/><text x="40" y="49">8</text></g>
+    <g class="own" transform="translate(240 400)"><rect class="edge" x="10" y="13" width="60" height="60" rx="14"/><rect x="10" y="8" width="60" height="60" rx="14"/><text x="40" y="49">B</text></g>
+    <g class="own" transform="translate(320 400)"><rect class="edge" x="10" y="13" width="60" height="60" rx="14"/><rect x="10" y="8" width="60" height="60" rx="14"/><text x="40" y="49">B</text></g>
     </svg>
+  </div>
+</a>
+
+<a class="tile sky" href="projects/ai-training.html">
+  <div class="pic">
+    <svg class="icons" viewBox="0 0 424 212" role="img" aria-label="Eight game pieces, one for each person on staff, each with an icon for a different kind of work">
+      <g class="hop" style="animation-delay: 0.00s"><rect class="edge" x="4" y="9" width="92" height="92" rx="21"/><rect class="face" x="4" y="2" width="92" height="92" rx="21"/><path transform="translate(24 22) scale(2.167)" d="M6 20v-8M12 20V5M18 20v-5"/></g>
+      <g class="hop hot" style="animation-delay: 0.06s"><rect class="edge" x="112" y="9" width="92" height="92" rx="21"/><rect class="face" x="112" y="2" width="92" height="92" rx="21"/><path transform="translate(132 22) scale(2.167)" d="M4 6h16v13H4zM4 11h16M10 11v8"/></g>
+      <g class="hop" style="animation-delay: 0.12s"><rect class="edge" x="220" y="9" width="92" height="92" rx="21"/><rect class="face" x="220" y="2" width="92" height="92" rx="21"/><path transform="translate(240 22) scale(2.167)" d="M12 21c4-4.4 6-7.5 6-10.4a6 6 0 0 0-12 0C6 13.5 8 16.6 12 21zM12 12.5a2 2 0 1 0 0-4 2 2 0 0 0 0 4z"/></g>
+      <g class="hop" style="animation-delay: 0.18s"><rect class="edge" x="328" y="9" width="92" height="92" rx="21"/><rect class="face" x="328" y="2" width="92" height="92" rx="21"/><path transform="translate(348 22) scale(2.167)" d="M7 3h7l4 4v14H7zM10.5 12h4M10.5 16h4"/></g>
+      <g class="hop" style="animation-delay: 0.24s"><rect class="edge" x="4" y="117" width="92" height="92" rx="21"/><rect class="face" x="4" y="110" width="92" height="92" rx="21"/><path transform="translate(24 130) scale(2.167)" d="M4 6h16v12H4zM4 7.5l8 6 8-6"/></g>
+      <g class="hop" style="animation-delay: 0.30s"><rect class="edge" x="112" y="117" width="92" height="92" rx="21"/><rect class="face" x="112" y="110" width="92" height="92" rx="21"/><path transform="translate(132 130) scale(2.167)" d="M4 6h16v14H4zM4 11h16M8 3.5v4M16 3.5v4"/></g>
+      <g class="hop hot" style="animation-delay: 0.36s"><rect class="edge" x="220" y="117" width="92" height="92" rx="21"/><rect class="face" x="220" y="110" width="92" height="92" rx="21"/><path transform="translate(240 130) scale(2.167)" d="M10.5 16.5a6 6 0 1 0 0-12 6 6 0 0 0 0 12zM15 15l5 5"/></g>
+      <g class="hop" style="animation-delay: 0.42s"><rect class="edge" x="328" y="117" width="92" height="92" rx="21"/><rect class="face" x="328" y="110" width="92" height="92" rx="21"/><path transform="translate(348 130) scale(2.167)" d="M4 5h16v11h-8l-4 4v-4H4z"/></g>
+    </svg>
+  </div>
+  <div class="text">
+    <h3>Teaching a whole staff to use AI</h3>
+    <p>I taught a nonprofit’s full <span class="keep">eight-person</span> staff a shared framework for using AI in their work.</p>
+    <div class="foot"><span>See what we did</span><span>Claude</span></div>
   </div>
 </a>
 

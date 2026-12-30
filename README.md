@@ -11,6 +11,7 @@ The site at [brandonnassir.github.io](https://brandonnassir.github.io). It's pla
 | `assets/site.css` | Every style. Colors and fonts are set once at the top |
 | `assets/site.js` | The Stratego replay |
 | `assets/img/` | Previews (880 by 560 pixels), the headshot, the tab icon and the share image |
+| `resume/` | The resume behind the Resume link. Both files are the same, so that older links still open it. When it changes, replace both |
 | `embedding_project.html` | The full analysis behind "How AI sees math problems". It uses the older `style.css` and `images/` |
 
 ## Updating a project
