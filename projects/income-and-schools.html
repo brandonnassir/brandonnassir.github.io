@@ -43,7 +43,7 @@
       <h1>Income and schools</h1>
       <p class="lede">Compares income with school outcomes across Westchester.</p>
       <div class="row">
-        <a class="btn" href="http://wca-dash-env.eba-aauyqeh9.us-east-1.elasticbeanstalk.com">Open the dashboard</a>
+        <a class="btn" href="../income-and-schools/index.html">Open the dashboard</a>
         <a class="btn quiet" href="https://github.com/brandonnassir/wca-project">View the code</a>
       </div>
     </div>
@@ -53,15 +53,29 @@
   </section>
 
   <dl class="facts">
-    <div><dt>Built with</dt><dd>Python, Dash, Plotly</dd></div>
-    <div><dt>When</dt><dd>January 2026</dd></div>
+    <div><dt>Built with</dt><dd>Python, JavaScript</dd></div>
+    <div><dt>When</dt><dd>January 2026, rebuilt December 2026</dd></div>
   </dl>
 
   <article class="story">
     <section>
+      <h2>The problem</h2>
+      <div>
+        <p>Westchester has 40 school districts, and their results are far apart. In one, 85% of third graders meet the state’s English standard. In another, 23% do. How closely do results like these follow household income, child poverty, school spending and reported domestic violence?</p>
+      </div>
+    </section>
+    <section>
       <h2>What I built</h2>
       <div>
-        <p>An interactive dashboard with a map and charts. It puts household income next to school outcomes for more than 40 towns and cities, so anyone can compare one place with another.</p>
+        <p>An interactive dashboard where a map and a chart work together. Pick one of four community factors and one of four school results, and the districts move to their new places. Point at a district to light it up on both. Leave one out, and the link is worked out again on the spot. A guided tour walks through the findings.</p>
+        <p>The first version, from January 2026, was a Python app built with Dash and Plotly that compared towns and cities. In December 2026 it was checked against its sources and rebuilt as a single web page, with newer data, school districts in place of towns, and corrected figures. <a href="../income-and-schools/what-changed.html">Read what changed, and why</a>.</p>
+      </div>
+    </section>
+    <section>
+      <h2>What came of it</h2>
+      <div>
+        <p>Income lines up with every school result. Districts with higher household income tend to have higher grade 3 English scores, higher graduation rates, lower suspension rates and higher AP exam scores. Spending per student shows no clear link with any of the four.</p>
+        <p>These are patterns across 40 districts, not proof that one thing causes another. Income and child poverty overlap heavily, and the domestic violence figures depend on how each police department reports.</p>
       </div>
     </section>
   </article>

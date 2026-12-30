@@ -10,6 +10,7 @@ The site at [brandonnassir.github.io](https://brandonnassir.github.io). It's pla
 | `projects/` | One page for each project |
 | `assets/site.css` | Every style. Colors and fonts are set once at the top |
 | `assets/site.js` | The Stratego replay |
+| `income-and-schools/` | The Income and schools dashboard and its write-up of what changed. These are built files, copied from the `docs` folder of the [wca-project](https://github.com/brandonnassir/wca-project) repo. Change them there, then copy them here |
 | `assets/speed-bumps/` | The map, charts, data and one-page summary for "NYC speed bumps" |
 | `assets/img/` | Previews (880 by 560 pixels), the headshot, the tab icon and the share image |
 | `resume/` | The resume behind the Resume link. Both files are the same, so that older links still open it. When it changes, replace both |
