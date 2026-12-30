@@ -82,6 +82,7 @@
   document.querySelectorAll("[data-layer]").forEach(button => button.addEventListener("click", () => {
     const g = groups[button.dataset.layer], on = !map.hasLayer(g);
     if (on) g.addTo(map); else g.remove();
+    if (on && button.dataset.layer === "slow") g.eachLayer(l => l.bringToBack());
     button.setAttribute("aria-pressed", on);
   }));
 
