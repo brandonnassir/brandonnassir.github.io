@@ -4,11 +4,11 @@
   <meta charset="utf-8">
   <title>NYC speed bumps | Brandon Washington</title>
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Compares crashes before and after speed bumps went in.">
+  <meta name="description" content="They didn’t cut crashes 37%, as I first reported. They do seem to protect people on foot.">
   <link rel="canonical" href="https://brandonnassir.github.io/projects/nyc-speed-bumps.html">
   <meta property="og:type" content="website">
   <meta property="og:title" content="NYC speed bumps | Brandon Washington">
-  <meta property="og:description" content="Compares crashes before and after speed bumps went in.">
+  <meta property="og:description" content="They didn’t cut crashes 37%, as I first reported. They do seem to protect people on foot.">
   <meta property="og:url" content="https://brandonnassir.github.io/projects/nyc-speed-bumps.html">
   <meta property="og:image" content="https://brandonnassir.github.io/assets/img/share.png">
   <meta property="og:image:alt" content="Brandon Nassir Washington, data analyst and AI builder, beside a Stratego board">
@@ -18,8 +18,12 @@
   <link rel="icon" href="../assets/img/icon-32.png" sizes="32x32">
   <link rel="apple-touch-icon" href="../assets/img/icon-180.png">
   <link rel="preload" href="../assets/fonts/rubik.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../assets/speed-bumps/leaflet/leaflet.css">
   <link rel="stylesheet" href="../assets/site.css">
   <script src="../assets/site.js" defer></script>
+  <script src="../assets/speed-bumps/leaflet/leaflet.js" defer></script>
+  <script src="../assets/speed-bumps/charts.js" data-source="../assets/speed-bumps/summary.json" defer></script>
+  <script src="../assets/speed-bumps/map.js" data-source="../assets/speed-bumps/map.json" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to the main content</a>
@@ -41,9 +45,11 @@
     <div class="title-text">
       <a class="back" href="../index.html#projects">All projects</a>
       <h1>NYC speed bumps</h1>
-      <p class="lede">Compares crashes before and after speed bumps went in.</p>
+      <p class="lede">They didn’t cut crashes 37%, as I first reported. They do seem to protect people on foot.</p>
       <div class="row">
-        <a class="btn" href="../Speed%20Bump%20Analysis.pdf">Read the report</a>
+        <a class="btn" href="#map">Explore the map</a>
+        <a class="btn quiet" href="https://colab.research.google.com/github/brandonnassir/nyc-speed-bumps/blob/main/speed_bumps.ipynb">Run the notebook</a>
+        <a class="btn quiet" href="../assets/speed-bumps/nyc-speed-bumps-summary.pdf">One-page summary</a>
       </div>
     </div>
     <div class="pic">
@@ -53,27 +59,165 @@
   </section>
 
   <dl class="facts">
-    <div><dt>Built with</dt><dd>Alteryx</dd></div>
-    <div><dt>When</dt><dd>2024</dd></div>
+    <div><dt>Built with</dt><dd>Python, GeoPandas, Leaflet</dd></div>
+    <div><dt>Data</dt><dd>2.3 million crash reports and the city’s list of speed bump requests</dd></div>
+    <div><dt>When</dt><dd>2024, rebuilt in December 2026</dd></div>
   </dl>
 
   <article class="story">
     <section>
       <h2>The problem</h2>
       <div>
-        <p>Do speed bumps reduce crashes, injuries and deaths in New York City?</p>
+        <p>For the 2024 Alteryx Datathon, I found that reported crashes fell 37% near New York’s new speed bumps. The count was right, but it left out a question. Would those crashes have fallen anyway?</p>
       </div>
     </section>
+
     <section>
       <h2>What I built</h2>
       <div>
-        <p>For the 2024 Alteryx Datathon, I matched crash locations with speed bump zones and compared equal periods before and after each one went in.</p>
+        <p>I rebuilt the analysis in Python with current city data and gave it a fairer test. The city adds speed bumps a few blocks at a time. So for 1,549 blocks that got them, I checked what happened over the same years on blocks in the same borough that were still waiting for theirs.</p>
+        <p>The <a href="https://github.com/brandonnassir/nyc-speed-bumps">code</a> is public, along with <a href="https://github.com/brandonnassir/nyc-speed-bumps/tree/main/original_2024">my 2024 version</a> and what it got wrong.</p>
       </div>
     </section>
+
     <section>
       <h2>What came of it</h2>
       <div>
-        <p>Traffic incidents in speed bump zones fell 37%, though cyclist injuries rose 5%. That’s a first look, not proof. Reported crashes also dropped after the pandemic, and this comparison doesn’t separate the two.</p>
+        <p>The 37% wasn’t the speed bumps. They do seem to protect people on foot, though, and they are slow to arrive.</p>
+        <ul class="stats">
+          <li><strong>39%</strong> How much reported crashes fell across the whole city over the same dates</li>
+          <li><strong>11%</strong> Fewer pedestrians hurt or killed than expected, going by blocks still waiting. The likely range is 2% to 18%</li>
+          <li><strong>6 years</strong> The typical wait for speed bumps built since 2022. For those built in 2011 to 2013, it was just over one</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <h2>Why crashes fell everywhere</h2>
+      <div>
+        <p>In April 2020, crashes with only property damage <a href="https://www.nyc.gov/site/nypd/services/vehicles-property/non-injury-vehicle-collisions.page">stopped having to be reported to police</a>. That count dropped across the city and never came back. Crashes where someone was hurt mostly did.</p>
+        <figure class="chart" data-chart="monthly">
+          <h3>Reported crashes each month in New York City</h3>
+          <div class="plot"></div>
+          <details class="numbers"></details>
+        </figure>
+      </div>
+    </section>
+
+    <section>
+      <h2>What the speed bumps changed</h2>
+      <div>
+        <p>So I counted people instead of crashes. For three years before the speed bumps, the two groups of blocks match. After, fewer pedestrians are hurt on the blocks that got them.</p>
+        <figure class="chart" data-chart="timeline">
+          <h3>Pedestrians hurt or killed, compared with blocks still waiting</h3>
+          <div class="plot"></div>
+          <figcaption>Each dot covers half a year. The shading is the likely range.</figcaption>
+          <details class="numbers"></details>
+        </figure>
+        <p>Cyclists, drivers and passengers show smaller drops that could be chance. A <a href="https://stacks.cdc.gov/view/cdc/262094">Columbia University study</a> of New York from 2015 to 2019 found nearly the same drop for pedestrians, 9%, but couldn’t rule out chance.</p>
+      </div>
+    </section>
+
+    <section class="wide" id="map">
+      <div class="intro">
+        <h2>Find your block</h2>
+        <p>These blocks have speed bumps, or were approved and are still waiting. Zoom in to see the streets. You can also turn on the blocks the city turned down as too slow, even though three or more pedestrians were hurt there in the last five years.</p>
+      </div>
+      <div class="map-box">
+        <div class="map-tools">
+          <div class="keys" role="group" aria-label="Choose what the map shows">
+            <button type="button" data-layer="bumps" aria-pressed="true"><i class="main"></i>Speed bumps</button>
+            <button type="button" data-layer="waiting" aria-pressed="true"><i class="second"></i>Approved, still waiting</button>
+            <button type="button" data-layer="slow" aria-pressed="false"><i class="third"></i>Turned down, 3 or more hurt</button>
+          </div>
+          <form id="map-search" role="search">
+            <label for="map-street">Find a street</label>
+            <input id="map-street" type="search" placeholder="Dahill Road" autocomplete="off">
+            <button type="submit">Find</button>
+          </form>
+        </div>
+        <div id="bump-map" role="region" aria-label="Map of speed bump blocks in New York City"></div>
+        <div class="map-time">
+          <button type="button" id="map-play">Play</button>
+          <input type="range" id="map-year" min="1996" max="2026" value="2026" step="1" aria-label="Show speed bumps built by this year">
+          <output id="map-year-text" for="map-year">2026</output>
+        </div>
+        <p id="map-status" role="status">Loading the map.</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>Who gets them</h2>
+      <div>
+        <p>Anyone can ask for speed bumps. On most streets, <a href="https://www.nyc.gov/html/dot//html/pedestrians/traffic-calming.shtml">the city’s rules</a> require the fastest 15% of drivers to be going at least 30 mph. The usual limit is 25. As that test became the main reason to say no, approvals fell from 28% of requests to 8%, and the wait for a yes grew.</p>
+        <div class="pair">
+          <figure class="chart" data-chart="approved">
+            <h3>Requests approved, by year asked</h3>
+            <div class="plot"></div>
+            <details class="numbers"></details>
+          </figure>
+          <figure class="chart" data-chart="wait">
+            <h3>Median wait in years, by year built</h3>
+            <div class="plot"></div>
+            <figcaption>2020 is left out. Only 10 were finished.</figcaption>
+            <details class="numbers"></details>
+          </figure>
+        </div>
+        <p>Except on bus and truck routes, the test measures speed, not harm. Over the last five years, blocks turned down as too slow had 1.6 pedestrians hurt per block. Blocks that were approved had 1.2.</p>
+        <p>Lower- and higher-income neighborhoods get new speed bumps at about the same rate. The harm isn’t spread that evenly. Per mile of street, pedestrians are hurt two to three times as often in the lowest-income fifth of the city as in the top two fifths.</p>
+        <figure class="chart">
+          <h3>Per 100 miles of street, by neighborhood income</h3>
+          <div class="scroll">
+          <table class="bars">
+            <thead><tr><th scope="col">Neighborhoods</th><th scope="col">New speed bump blocks since 2015</th><th scope="col">Pedestrians hurt each year</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Lowest income</th><td><span class="bar main" style="--w:0.140"></span>37</td><td><span class="bar second" style="--w:1.000"></span>264</td></tr>
+              <tr><th scope="row">Second</th><td><span class="bar main" style="--w:0.152"></span>40</td><td><span class="bar second" style="--w:0.727"></span>192</td></tr>
+              <tr><th scope="row">Middle</th><td><span class="bar main" style="--w:0.152"></span>40</td><td><span class="bar second" style="--w:0.553"></span>146</td></tr>
+              <tr><th scope="row">Fourth</th><td><span class="bar main" style="--w:0.144"></span>38</td><td><span class="bar second" style="--w:0.314"></span>83</td></tr>
+              <tr><th scope="row">Highest income</th><td><span class="bar main" style="--w:0.148"></span>39</td><td><span class="bar second" style="--w:0.496"></span>131</td></tr>
+            </tbody>
+          </table>
+          </div>
+          <figcaption>Each group holds a fifth of the city’s residents. Many of these crashes happen on streets with more than one lane each way, where speed bumps aren’t allowed.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section>
+      <h2>Where the next ones could go</h2>
+      <div>
+        <p>These approved blocks are still waiting, and they had the most pedestrians hurt in the last five years. <a href="../assets/speed-bumps/waiting_list.csv" download>Download the full list</a>.</p>
+        <div class="scroll">
+        <table class="list">
+          <thead><tr><th scope="col">Block</th><th scope="col">Years waiting</th><th scope="col">Pedestrians hurt</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Ocean Parkway from Avenue R to Avenue T<span>Brooklyn</span></th><td>7</td><td>18</td></tr>
+            <tr><th scope="row">50 Street from 5 Avenue to 6 Avenue<span>Brooklyn</span></th><td>4</td><td>13</td></tr>
+            <tr><th scope="row">Bedford Avenue from Foster Avenue to Farragut Road<span>Brooklyn</span></th><td>6</td><td>12</td></tr>
+            <tr><th scope="row">Four Corners Road from Richmond Road to Romer Road<span>Staten Island</span></th><td>3</td><td>6</td></tr>
+            <tr><th scope="row">52 Street from Queens Boulevard to Skillman Avenue<span>Queens</span></th><td>11</td><td>6</td></tr>
+            <tr><th scope="row">Eastern Parkway from Underhill Avenue to Washington Avenue<span>Brooklyn</span></th><td>3</td><td>6</td></tr>
+            <tr><th scope="row">Dahill Road from Avenue M to Kings Highway<span>Brooklyn</span></th><td>6</td><td>6</td></tr>
+            <tr><th scope="row">West 7 Street from Avenue O to Quentin Road<span>Brooklyn</span></th><td>3</td><td>6</td></tr>
+          </tbody>
+        </table>
+        </div>
+        <p class="small">Counts include every crash within 100 feet. On wide roads and at busy corners, some of those happened in traffic that a speed bump wouldn’t slow. Check each block in person before drawing conclusions.</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>How sure I am</h2>
+      <div>
+        <p>Fairly sure, not certain. I changed my choices one at a time, and every version showed fewer pedestrians hurt. When I shuffled the installation dates at random, chance alone gave a change this big about 4% of the time.</p>
+        <figure class="chart" data-chart="checks">
+          <h3>Change in pedestrians hurt, one test at a time</h3>
+          <div class="plot"></div>
+          <details class="numbers"></details>
+        </figure>
+        <p>Three limits matter most. Police reports miss some injuries, and one crash in ten has no usable location. Speed bumps can arrive with other changes, such as new signs, that I can’t separate. And 11% is an average, so it won’t hold for every block.</p>
+        <p>One thing I can’t explain yet: speed bumps put in since 2021 show a much bigger drop than older ones.</p>
       </div>
     </section>
   </article>

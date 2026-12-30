@@ -10,6 +10,7 @@ The site at [brandonnassir.github.io](https://brandonnassir.github.io). It's pla
 | `projects/` | One page for each project |
 | `assets/site.css` | Every style. Colors and fonts are set once at the top |
 | `assets/site.js` | The Stratego replay |
+| `assets/speed-bumps/` | The map, charts, data and one-page summary for "NYC speed bumps" |
 | `assets/img/` | Previews (880 by 560 pixels), the headshot, the tab icon and the share image |
 | `resume/` | The resume behind the Resume link. Both files are the same, so that older links still open it. When it changes, replace both |
 | `embedding_project.html` | The full analysis behind "How AI sees math problems". It uses the older `style.css` and `images/` |
@@ -21,6 +22,12 @@ The site at [brandonnassir.github.io](https://brandonnassir.github.io). It's pla
 3. If the preview changes, save the new one over the old one in `assets/img/` at the same size.
 4. If its one-line description changes, update its tile in `index.html` too.
 5. To show a different Stratego game, replace the setups and moves at the top of `assets/site.js`.
+
+## Updating the NYC speed bumps data
+
+1. Run the notebook in [nyc-speed-bumps](https://github.com/brandonnassir/nyc-speed-bumps).
+2. Copy `summary.json`, `map.json` and `waiting_list.csv` from its `results/` folder into `assets/speed-bumps/`. The map and charts read them.
+3. Update the numbers in the page's text, its tables and the one-page summary by hand.
 
 ## Adding a project
 
