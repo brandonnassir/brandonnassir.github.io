@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>How AI sees math problems | Brandon Washington</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Tests what a language model picks up about SAT math.">
+  <link rel="canonical" href="https://brandonnassir.github.io/projects/sat-embeddings.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="How AI sees math problems | Brandon Washington">
+  <meta property="og:description" content="Tests what a language model picks up about SAT math.">
+  <meta property="og:url" content="https://brandonnassir.github.io/projects/sat-embeddings.html">
+  <meta property="og:image" content="https://brandonnassir.github.io/assets/img/share.png">
+  <meta property="og:image:alt" content="Brandon Nassir Washington, data analyst and AI builder, beside a Stratego board">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#10382c">
+  <link rel="icon" href="../assets/img/icon.svg" type="image/svg+xml">
+  <link rel="icon" href="../assets/img/icon-32.png" sizes="32x32">
+  <link rel="apple-touch-icon" href="../assets/img/icon-180.png">
+  <link rel="preload" href="../assets/fonts/rubik.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../assets/site.css">
+  <script src="../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the main content</a>
+<div class="wrap">
+<div class="page">
+
+<header class="top">
+  <a href="mailto:brandon.nassir23@gmail.com">brandon.nassir23@gmail.com</a>
+  <nav aria-label="Main">
+    <a href="../index.html#projects">Projects</a>
+    <a href="../index.html#about">About</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main class="project" id="main">
+  <section class="title">
+    <div class="title-text">
+      <a class="back" href="../index.html#projects">All projects</a>
+      <h1>How AI sees math problems</h1>
+      <p class="lede">Tests what a language model picks up about SAT math.</p>
+      <div class="row">
+        <a class="btn" href="../embedding_project.html">Read the full analysis</a>
+      </div>
+    </div>
+    <div class="pic">
+      <img src="../assets/img/sat-embeddings.webp" alt="A map of 1,275 SAT math problems, colored by topic. Problems about the same topic sit close together." width="880" height="560">
+    </div>
+  </section>
+
+  <dl class="facts">
+    <div><dt>Built with</dt><dd>Python, text embeddings, t-SNE</dd></div>
+  </dl>
+
+  <article class="story">
+    <section>
+      <h2>The problem</h2>
+      <div>
+        <p>Language models turn text into long lists of numbers called embeddings. Do those numbers hold what a teacher would notice about a math problem, such as its topic, the skill it tests and how hard it is?</p>
+      </div>
+    </section>
+    <section>
+      <h2>What I built</h2>
+      <div>
+        <p>I made embeddings from 1,275 SAT math problems, using the text, the solution and a short summary of each one. I mapped them so that similar problems sit close together, then measured how often a problem’s 10 nearest neighbors share its topic, skill and difficulty.</p>
+      </div>
+    </section>
+    <section>
+      <h2>What came of it</h2>
+      <div>
+        <p>Skill came through most clearly. With the summaries, neighbors shared a skill 11.6 times as often as chance would predict. They shared a topic 3.4 times as often, and a difficulty level only 1.4 times. The model picks up what a problem is about far better than how hard it is.</p>
+      </div>
+    </section>
+  </article>
+
+  <nav class="more" aria-label="Next project">
+    <p>Next: SAT problem recommender</p>
+    <a class="btn" href="sat-recommender.html">See how it works</a>
+  </nav>
+</main>
+
+<footer class="contact" id="contact">
+  <div>
+    <h2>Get in touch</h2>
+    <p>I’m open to new roles, projects and tutoring. I work at Westchester Children’s Association, but this site is my own and doesn’t speak for WCA.</p>
+  </div>
+  <div class="row">
+    <a class="btn" href="mailto:brandon.nassir23@gmail.com">Email me</a>
+    <a class="btn quiet" href="https://www.linkedin.com/in/brandon-washington-278a79253/">LinkedIn</a>
+    <a class="btn quiet" href="https://github.com/brandonnassir">GitHub</a>
+  </div>
+</footer>
+</div>
+</div>
+</body>
+</html>

@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Stratego AI | Brandon Washington</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="An AI that learns a hidden-piece board game by playing itself, on one Mac mini.">
+  <link rel="canonical" href="https://brandonnassir.github.io/projects/stratego.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Stratego AI | Brandon Washington">
+  <meta property="og:description" content="An AI that learns a hidden-piece board game by playing itself, on one Mac mini.">
+  <meta property="og:url" content="https://brandonnassir.github.io/projects/stratego.html">
+  <meta property="og:image" content="https://brandonnassir.github.io/assets/img/share.png">
+  <meta property="og:image:alt" content="Brandon Nassir Washington, data analyst and AI builder, beside a Stratego board">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#10382c">
+  <link rel="icon" href="../assets/img/icon.svg" type="image/svg+xml">
+  <link rel="icon" href="../assets/img/icon-32.png" sizes="32x32">
+  <link rel="apple-touch-icon" href="../assets/img/icon-180.png">
+  <link rel="preload" href="../assets/fonts/rubik.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../assets/site.css">
+  <script src="../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the main content</a>
+<div class="wrap">
+<div class="page">
+
+<header class="top">
+  <a href="mailto:brandon.nassir23@gmail.com">brandon.nassir23@gmail.com</a>
+  <nav aria-label="Main">
+    <a href="../index.html#projects">Projects</a>
+    <a href="../index.html#about">About</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main class="project" id="main">
+  <section class="title">
+    <div class="title-text">
+      <a class="back" href="../index.html#projects">All projects</a>
+      <h1>Stratego AI</h1>
+      <p class="lede">An AI that learns a hidden-piece board game by playing itself, on one Mac mini.</p>
+      <div class="row">
+        <a class="btn" href="https://github.com/brandonnassir/stratego">View the code</a>
+      </div>
+    </div>
+    <div class="game">
+      <div class="board" data-replay data-start="0" role="img" aria-label="A Stratego board replaying a recorded game. Pieces slide between squares, and their ranks appear when they fight.">
+        <div class="lake" style="left: 20%"></div>
+        <div class="lake" style="left: 60%"></div>
+      </div>
+      <div class="game-foot">
+        <p>A recorded game between two test players from my Stratego project. Blank pieces are still hidden from the other side.</p>
+        <div>
+          <button type="button" data-play>Play</button>
+          <button type="button" data-peek aria-pressed="false">Show hidden pieces</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <dl class="facts">
+    <div><dt>Built with</dt><dd>Python and PyTorch, on a Mac mini (M4 Pro)</dd></div>
+    <div><dt>When</dt><dd>Started August 2026</dd></div>
+  </dl>
+
+  <article class="story">
+    <section>
+      <h2>The problem</h2>
+      <div>
+        <p>In chess, both players can see everything. In Stratego, each side has 40 pieces and hides what they are. You usually find out only when two of them fight, so a good player has to guess, remember and bluff.</p>
+        <p>That makes it hard for an AI. Two of the strongest, one from a DeepMind team and one from the recent Ataraxos paper, trained on data-center hardware.</p>
+      </div>
+    </section>
+    <section>
+      <h2>What I built</h2>
+      <div>
+        <p>I scaled those methods down into an algorithm that needs far less computing power. The AI plays against itself, learns from what worked and plays again, all on one Mac mini.</p>
+        <figure>
+          <div class="pic" style="border-radius: 14px; aspect-ratio: 10 / 6">
+            <svg class="board-view" viewBox="0 0 800 480" preserveAspectRatio="xMidYMid slice" role="img" aria-label="The board as the orange player sees it. Orange pieces show their ranks, and most blue pieces show a question mark.">
+            <rect width="800" height="480" fill="#1d5443"/>
+            <rect x="160" y="240" width="80" height="80" fill="#0a4f6b"/>
+            <rect x="240" y="240" width="80" height="80" fill="#0a4f6b"/>
+            <rect x="480" y="240" width="80" height="80" fill="#0a4f6b"/>
+            <rect x="560" y="240" width="80" height="80" fill="#0a4f6b"/>
+            <rect x="160" y="160" width="80" height="80" fill="#0a4f6b"/>
+            <rect x="240" y="160" width="80" height="80" fill="#0a4f6b"/>
+            <rect x="480" y="160" width="80" height="80" fill="#0a4f6b"/>
+            <rect x="560" y="160" width="80" height="80" fill="#0a4f6b"/>
+            <path d="M0 0V480M80 0V480M160 0V480M240 0V480M320 0V480M400 0V480M480 0V480M560 0V480M640 0V480M720 0V480M800 0V480M0 0H800M0 80H800M0 160H800M0 240H800M0 320H800M0 400H800M0 480H800" stroke="#2c6a56"/>
+            <g class="rival" transform="translate(0 0)"><rect class="edge" x="10" y="13" width="60" height="60" rx="14"/><rect x="10" y="8" width="60" height="60" rx="14"/><text x="40" y="49">3</text></g>
+            <g class="rival" transform="translate(80 0)"><rect class="edge" x="10" y="13" width="60" height="60" rx="14"/><rect x="10" y="8" width="60" height="60" rx="14"/><text class="unknown" x="40" y="49">?</text><text class="true-rank" x="40" y="49">B</text></g>
+            <g class="rival" transform="translate(160 0)"><rect class="edge" x="10" y="13" width="60" height="60" rx="14"/><rect x="10" y="8" width="60" height="60" rx="14"/><text class="unknown" x="40" y="49">?</text><text class="true-rank" x="40" y="49">2</text></g>
+            <g class="rival" transform="translate(240 0)"><rect class="edge" x="10" y="13" width="60" height="60" rx="14"/><rect x="10" y="8" width="60" height="60" rx="14"/><text class="unknown" x="40" y="49">?</text><text class="true-rank" x="40" y="49">3</text></g>
+            <g class="rival" transform="translate(320 0)"><rect class="edge" x="10" y="13" width="60" height="60" rx="14"/><rect x="10" y="8" width="60" height="60" rx="14"/><text class="unknown" x="40" y="49">?</text><text class="true-rank" x="40" y="49">2</text></g>
+            <g class="rival" transform="translate(400 0)"><rect class="edge" x="10" y="13" width="60" height="60" rx="14"/><rect x="10" y="8" width="60" height="60" rx="14"/><text x="40" y="49">3</text></g>
+            <g class="rival" transform="translate(480 0)"><rect class="edge" x="10" y="13" width="60" height="60" rx="14"/><rect x="10" y="8" width="60" height="60" rx="14"/><text class="unknown" x="40" y="49">?</text><text class="true-rank" x="40" y="49">4</text></g>
+            <g class="rival" transform="translate(640 0)"><rect class="edge" x="10" y="13" width="60" height="60" rx="14"/><rect x="10" y="8" width="60" height="60" rx="14"/><text class="unknown" x="40" y="49">?</text><text class="true-rank" x="40" y="49">8</text></g>
+            <g class="rival" transform="translate(160 80)"><rect class="edge" x="10" y="13" width="60" height="60" rx="14"/><rect x="10" y="8" width="60" height="60" rx="14"/><text class="unknown" x="40" y="49">?</text><text class="true-rank" x="40" y="49">8</text></g>
+            <g class="rival" transform="translate(240 80)"><rect class="edge" x="10" y="13" width="60" height="60" rx="14"/><rect x="10" y="8" width="60" height="60" rx="14"/><text class="unknown" x="40" y="49">?</text><text class="true-rank" x="40" y="49">6</text></g>
+            <g class="rival" transform="translate(400 80)"><rect class="edge" x="10" y="13" width="60" height="60" rx="14"/><rect x="10" y="8" width="60" height="60" rx="14"/><text class="unknown" x="40" y="49">?</text><text class="true-rank" x="40" y="49">4</text></g>
+            <g class="rival" transform="translate(480 80)"><rect class="edge" x="10" y="13" width="60" height="60" rx="14"/><rect x="10" y="8" width="60" height="60" rx="14"/><text class="unknown" x="40" y="49">?</text><text class="true-rank" x="40" y="49">4</text></g>
+            <g class="rival" transform="translate(640 80)"><rect class="edge" x="10" y="13" width="60" height="60" rx="14"/><rect x="10" y="8" width="60" height="60" rx="14"/><text class="unknown" x="40" y="49">?</text><text class="true-rank" x="40" y="49">S</text></g>
+            <g class="own" transform="translate(320 160)"><rect class="edge" x="10" y="13" width="60" height="60" rx="14"/><rect x="10" y="8" width="60" height="60" rx="14"/><text x="40" y="49">6</text></g>
+            <g class="own" transform="translate(80 240)"><rect class="edge" x="10" y="13" width="60" height="60" rx="14"/><rect x="10" y="8" width="60" height="60" rx="14"/><text x="40" y="49">3</text></g>
+            <g class="own" transform="translate(320 240)"><rect class="edge" x="10" y="13" width="60" height="60" rx="14"/><rect x="10" y="8" width="60" height="60" rx="14"/><text x="40" y="49">7</text></g>
+            <g class="own" transform="translate(80 320)"><rect class="edge" x="10" y="13" width="60" height="60" rx="14"/><rect x="10" y="8" width="60" height="60" rx="14"/><text x="40" y="49">5</text></g>
+            <g class="own" transform="translate(160 320)"><rect class="edge" x="10" y="13" width="60" height="60" rx="14"/><rect x="10" y="8" width="60" height="60" rx="14"/><text x="40" y="49">2</text></g>
+            <g class="own" transform="translate(240 320)"><rect class="edge" x="10" y="13" width="60" height="60" rx="14"/><rect x="10" y="8" width="60" height="60" rx="14"/><text x="40" y="49">4</text></g>
+            <g class="own" transform="translate(320 320)"><rect class="edge" x="10" y="13" width="60" height="60" rx="14"/><rect x="10" y="8" width="60" height="60" rx="14"/><text x="40" y="49">7</text></g>
+            <g class="own" transform="translate(400 320)"><rect class="edge" x="10" y="13" width="60" height="60" rx="14"/><rect x="10" y="8" width="60" height="60" rx="14"/><text x="40" y="49">4</text></g>
+            <g class="own" transform="translate(480 320)"><rect class="edge" x="10" y="13" width="60" height="60" rx="14"/><rect x="10" y="8" width="60" height="60" rx="14"/><text x="40" y="49">7</text></g>
+            <g class="own" transform="translate(560 320)"><rect class="edge" x="10" y="13" width="60" height="60" rx="14"/><rect x="10" y="8" width="60" height="60" rx="14"/><text x="40" y="49">5</text></g>
+            <g class="rival" transform="translate(640 320)"><rect class="edge" x="10" y="13" width="60" height="60" rx="14"/><rect x="10" y="8" width="60" height="60" rx="14"/><text x="40" y="49">4</text></g>
+            <g class="own" transform="translate(160 400)"><rect class="edge" x="10" y="13" width="60" height="60" rx="14"/><rect x="10" y="8" width="60" height="60" rx="14"/><text x="40" y="49">3</text></g>
+            <g class="own" transform="translate(240 400)"><rect class="edge" x="10" y="13" width="60" height="60" rx="14"/><rect x="10" y="8" width="60" height="60" rx="14"/><text x="40" y="49">3</text></g>
+            <g class="own" transform="translate(400 400)"><rect class="edge" x="10" y="13" width="60" height="60" rx="14"/><rect x="10" y="8" width="60" height="60" rx="14"/><text x="40" y="49">2</text></g>
+            <g class="own" transform="translate(480 400)"><rect class="edge" x="10" y="13" width="60" height="60" rx="14"/><rect x="10" y="8" width="60" height="60" rx="14"/><text x="40" y="49">8</text></g>
+            <g class="own" transform="translate(560 400)"><rect class="edge" x="10" y="13" width="60" height="60" rx="14"/><rect x="10" y="8" width="60" height="60" rx="14"/><text x="40" y="49">B</text></g>
+            <g class="own" transform="translate(640 400)"><rect class="edge" x="10" y="13" width="60" height="60" rx="14"/><rect x="10" y="8" width="60" height="60" rx="14"/><text x="40" y="49">B</text></g>
+            </svg>
+          </div>
+          <figcaption>The board as the orange player sees it. It knows its own pieces, and it has to work out what the question marks are.</figcaption>
+        </figure>
+      </div>
+    </section>
+  </article>
+
+  <nav class="more" aria-label="Next project">
+    <p>Next: SAT practice exams</p>
+    <a class="btn" href="sat-practice-exams.html">See how it works</a>
+  </nav>
+</main>
+
+<footer class="contact" id="contact">
+  <div>
+    <h2>Get in touch</h2>
+    <p>I’m open to new roles, projects and tutoring. I work at Westchester Children’s Association, but this site is my own and doesn’t speak for WCA.</p>
+  </div>
+  <div class="row">
+    <a class="btn" href="mailto:brandon.nassir23@gmail.com">Email me</a>
+    <a class="btn quiet" href="https://www.linkedin.com/in/brandon-washington-278a79253/">LinkedIn</a>
+    <a class="btn quiet" href="https://github.com/brandonnassir">GitHub</a>
+  </div>
+</footer>
+</div>
+</div>
+</body>
+</html>

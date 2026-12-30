@@ -1,466 +1,260 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="utf-8">
+  <title>Brandon Washington | Data analyst and AI builder</title>
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Brandon Washington's portfolio - Data Science, Machine Learning, and Education Technology projects showcasing NLP, recommendation systems, and predictive analytics.">
-  <meta name="author" content="Brandon Nassir Washington">
-  <title>Brandon Washington | Data Science Portfolio</title>
-
-  <!-- Google Fonts -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
-
-  <!-- Bootstrap CSS -->
-  <link 
-    rel="stylesheet" 
-    href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css"
-    integrity="sha384-rbsA2VBKQhggwzxH7pPCaAqO46MgnOM80zW1RWuH61DGLwZJEdK2Kadq2F9CUG65"
-    crossorigin="anonymous"
-  >
-  
-  <!-- Custom CSS -->
-  <link rel="stylesheet" href="style.css">
+  <meta name="description" content="I turn slow, manual work into automated systems that people can run themselves. See my projects in AI, data science and public dashboards.">
+  <link rel="canonical" href="https://brandonnassir.github.io/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Brandon Washington | Data analyst and AI builder">
+  <meta property="og:description" content="I turn slow, manual work into automated systems that people can run themselves. See my projects in AI, data science and public dashboards.">
+  <meta property="og:url" content="https://brandonnassir.github.io/">
+  <meta property="og:image" content="https://brandonnassir.github.io/assets/img/share.png">
+  <meta property="og:image:alt" content="Brandon Nassir Washington, data analyst and AI builder, beside a Stratego board">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#10382c">
+  <link rel="icon" href="assets/img/icon.svg" type="image/svg+xml">
+  <link rel="icon" href="assets/img/icon-32.png" sizes="32x32">
+  <link rel="apple-touch-icon" href="assets/img/icon-180.png">
+  <link rel="preload" href="assets/fonts/rubik.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/site.css">
+  <script src="assets/site.js" defer></script>
 </head>
 <body>
+<a class="skip" href="#main">Skip to the main content</a>
+<div class="wrap">
+<div class="page">
 
-  <!-- Mobile Menu Toggle -->
-  <button class="mobile-menu-toggle" onclick="toggleMobileMenu()">
-    ☰
-  </button>
-
-  <!-- Sidebar Navigation -->
-  <nav class="sidebar d-flex flex-column align-items-start p-3">
-    <div>
-      <a href="./index.html" class="nav-link mb-3 active-link">Home</a>
-      <a href="./about.html" class="nav-link mb-3">About</a>
-      <a href="resume/Brandon_Washington_CB.pdf" target="_blank" class="nav-link mb-3">Resume</a>
-      <a href="./contact.html" class="nav-link">Contact</a>
-    </div>
-    <footer class="mt-5 footer-bottom">
-      <div class="container text-center py-4">
-        <div class="mb-3">
-          <a href="mailto:brandon.nassir23@gmail.com" target="_blank" class="footer-icon">
-            <img src="images/icons/gmail.png" alt="gmail" height="40">
-          </a>
-          <a href="https://www.linkedin.com/in/brandon-washington-278a79253/" target="_blank" class="footer-icon">
-            <img src="images/icons/linkedin.png" alt="LinkedIn" height="40">
-          </a>
-          <a href="https://github.com/brandonnassir" target="_blank" class="footer-icon">
-            <img src="images/icons/github.png" alt="Github" height="40">
-          </a>
-        </div>
-        <div style="font-family:'Georgia';">
-          Copyright &copy;
-          <span id="year"></span>
-          All Rights Reserved
-        </div>
-      </div>
-    </footer>
+<header class="top">
+  <a href="mailto:brandon.nassir23@gmail.com">brandon.nassir23@gmail.com</a>
+  <nav aria-label="Main">
+    <a href="#projects">Projects</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
   </nav>
+</header>
 
-  <!-- Main Content -->
-  <main class="content-wrapper">
-
-    <!-- Introduction Section -->
-    <div class="container pt-4">
-      <div class="row align-items-center mb-5">
-        <!-- Text Column -->
-        <div class="col-md-6 order-md-1 mb-4">
-          <h1 class="display-4 fw-bold" style="font-family: 'Georgia';">
-            Brandon Nassir Washington
-          </h1>
-          <p style="font-family:'Courier New', Courier, monospace;font-style: italic;font-weight:bold;font-size:medium;">
-            Data Science · Machine Learning · Education Technology
-          </p>
-        </div>
-        <!-- Image Column -->
-        <div class="col-md-6 order-md-2 text-center">
-          <img 
-            src="images/graduation.JPG" 
-            alt="my pic" 
-            class="img-fluid rounded profile-image"
-            style="max-width: 70%;"
-          >
-        </div>
+<main id="main">
+<section class="hero">
+  <div class="hero-text">
+    <h1><span class="name">Brandon Nassir Washington</span><span class="role">Data analyst and AI builder</span></h1>
+    <p class="lede">I turn slow, manual work into automated systems that people can run themselves.</p>
+    <div class="row">
+      <a class="btn" href="#projects">See my projects</a>
+      <a class="btn quiet" href="mailto:brandon.nassir23@gmail.com">Email me</a>
+    </div>
+  </div>
+  <div class="game">
+    <div class="board" data-replay data-start="24" role="img" aria-label="A Stratego board replaying a recorded game. Pieces slide between squares, and their ranks appear when they fight.">
+      <div class="lake" style="left: 20%"></div>
+      <div class="lake" style="left: 60%"></div>
+    </div>
+    <div class="game-foot">
+      <p>A recorded game between two test players from my Stratego project. Blank pieces are still hidden from the other side.</p>
+      <div>
+        <button type="button" data-play>Play</button>
+        <button type="button" data-peek aria-pressed="false">Show hidden pieces</button>
       </div>
     </div>
+  </div>
+</section>
 
-    <!-- About/Personal Statement -->
-    <div class="container mb-5">
-      <div class="row">
-        <div class="col">
-          <h2 class="mb-3" style="font-family: 'Georgia';"><strong>Hey!</strong></h2>
-          <p style="font-family:'Georgia';font-size: larger;">
-            I am a soon-to-be Master's student pursuing a degree in 
-            <strong style="color: #568ef5;">Data Science</strong>.
-            I received my Bachelor's degree at Binghamton University in 2023, where I majored in 
-            <strong style="color: #568ef5;">Physics</strong>.
-            I have a strong passion for education and technology.
-            My work focuses on leveraging Natural Language Processing and Machine Learning to create adaptive learning tools.
-            I am eager to continue exploring innovative solutions for personalized education.
-          </p>
-        </div>
-      </div>
-    </div>
+<section id="projects">
+<h2 class="section-title">Projects</h2>
+<div class="squares">
 
+<a class="tile lead" href="projects/stratego.html">
+  <div class="text">
+    <h3>Stratego AI</h3>
+    <p>An AI for a board game where you can’t see your opponent’s pieces. It learns by playing itself, on one Mac mini.</p>
+    <p>I scaled down methods from a DeepMind team and the Ataraxos paper. Both trained on data-center hardware.</p>
+    <div class="foot"><span>See how it works</span><span>PyTorch</span></div>
+  </div>
+  <div class="pic">
+    <svg class="board-view" viewBox="0 0 800 480" preserveAspectRatio="xMidYMid slice" role="img" aria-label="The board as the orange player sees it. Orange pieces show their ranks, and most blue pieces show a question mark.">
+    <rect width="800" height="480" fill="#1d5443"/>
+    <rect x="160" y="240" width="80" height="80" fill="#0a4f6b"/>
+    <rect x="240" y="240" width="80" height="80" fill="#0a4f6b"/>
+    <rect x="480" y="240" width="80" height="80" fill="#0a4f6b"/>
+    <rect x="560" y="240" width="80" height="80" fill="#0a4f6b"/>
+    <rect x="160" y="160" width="80" height="80" fill="#0a4f6b"/>
+    <rect x="240" y="160" width="80" height="80" fill="#0a4f6b"/>
+    <rect x="480" y="160" width="80" height="80" fill="#0a4f6b"/>
+    <rect x="560" y="160" width="80" height="80" fill="#0a4f6b"/>
+    <path d="M0 0V480M80 0V480M160 0V480M240 0V480M320 0V480M400 0V480M480 0V480M560 0V480M640 0V480M720 0V480M800 0V480M0 0H800M0 80H800M0 160H800M0 240H800M0 320H800M0 400H800M0 480H800" stroke="#2c6a56"/>
+    <g class="rival" transform="translate(0 0)"><rect class="edge" x="10" y="13" width="60" height="60" rx="14"/><rect x="10" y="8" width="60" height="60" rx="14"/><text x="40" y="49">3</text></g>
+    <g class="rival" transform="translate(80 0)"><rect class="edge" x="10" y="13" width="60" height="60" rx="14"/><rect x="10" y="8" width="60" height="60" rx="14"/><text class="unknown" x="40" y="49">?</text><text class="true-rank" x="40" y="49">B</text></g>
+    <g class="rival" transform="translate(160 0)"><rect class="edge" x="10" y="13" width="60" height="60" rx="14"/><rect x="10" y="8" width="60" height="60" rx="14"/><text class="unknown" x="40" y="49">?</text><text class="true-rank" x="40" y="49">2</text></g>
+    <g class="rival" transform="translate(240 0)"><rect class="edge" x="10" y="13" width="60" height="60" rx="14"/><rect x="10" y="8" width="60" height="60" rx="14"/><text class="unknown" x="40" y="49">?</text><text class="true-rank" x="40" y="49">3</text></g>
+    <g class="rival" transform="translate(320 0)"><rect class="edge" x="10" y="13" width="60" height="60" rx="14"/><rect x="10" y="8" width="60" height="60" rx="14"/><text class="unknown" x="40" y="49">?</text><text class="true-rank" x="40" y="49">2</text></g>
+    <g class="rival" transform="translate(400 0)"><rect class="edge" x="10" y="13" width="60" height="60" rx="14"/><rect x="10" y="8" width="60" height="60" rx="14"/><text x="40" y="49">3</text></g>
+    <g class="rival" transform="translate(480 0)"><rect class="edge" x="10" y="13" width="60" height="60" rx="14"/><rect x="10" y="8" width="60" height="60" rx="14"/><text class="unknown" x="40" y="49">?</text><text class="true-rank" x="40" y="49">4</text></g>
+    <g class="rival" transform="translate(640 0)"><rect class="edge" x="10" y="13" width="60" height="60" rx="14"/><rect x="10" y="8" width="60" height="60" rx="14"/><text class="unknown" x="40" y="49">?</text><text class="true-rank" x="40" y="49">8</text></g>
+    <g class="rival" transform="translate(160 80)"><rect class="edge" x="10" y="13" width="60" height="60" rx="14"/><rect x="10" y="8" width="60" height="60" rx="14"/><text class="unknown" x="40" y="49">?</text><text class="true-rank" x="40" y="49">8</text></g>
+    <g class="rival" transform="translate(240 80)"><rect class="edge" x="10" y="13" width="60" height="60" rx="14"/><rect x="10" y="8" width="60" height="60" rx="14"/><text class="unknown" x="40" y="49">?</text><text class="true-rank" x="40" y="49">6</text></g>
+    <g class="rival" transform="translate(400 80)"><rect class="edge" x="10" y="13" width="60" height="60" rx="14"/><rect x="10" y="8" width="60" height="60" rx="14"/><text class="unknown" x="40" y="49">?</text><text class="true-rank" x="40" y="49">4</text></g>
+    <g class="rival" transform="translate(480 80)"><rect class="edge" x="10" y="13" width="60" height="60" rx="14"/><rect x="10" y="8" width="60" height="60" rx="14"/><text class="unknown" x="40" y="49">?</text><text class="true-rank" x="40" y="49">4</text></g>
+    <g class="rival" transform="translate(640 80)"><rect class="edge" x="10" y="13" width="60" height="60" rx="14"/><rect x="10" y="8" width="60" height="60" rx="14"/><text class="unknown" x="40" y="49">?</text><text class="true-rank" x="40" y="49">S</text></g>
+    <g class="own" transform="translate(320 160)"><rect class="edge" x="10" y="13" width="60" height="60" rx="14"/><rect x="10" y="8" width="60" height="60" rx="14"/><text x="40" y="49">6</text></g>
+    <g class="own" transform="translate(80 240)"><rect class="edge" x="10" y="13" width="60" height="60" rx="14"/><rect x="10" y="8" width="60" height="60" rx="14"/><text x="40" y="49">3</text></g>
+    <g class="own" transform="translate(320 240)"><rect class="edge" x="10" y="13" width="60" height="60" rx="14"/><rect x="10" y="8" width="60" height="60" rx="14"/><text x="40" y="49">7</text></g>
+    <g class="own" transform="translate(80 320)"><rect class="edge" x="10" y="13" width="60" height="60" rx="14"/><rect x="10" y="8" width="60" height="60" rx="14"/><text x="40" y="49">5</text></g>
+    <g class="own" transform="translate(160 320)"><rect class="edge" x="10" y="13" width="60" height="60" rx="14"/><rect x="10" y="8" width="60" height="60" rx="14"/><text x="40" y="49">2</text></g>
+    <g class="own" transform="translate(240 320)"><rect class="edge" x="10" y="13" width="60" height="60" rx="14"/><rect x="10" y="8" width="60" height="60" rx="14"/><text x="40" y="49">4</text></g>
+    <g class="own" transform="translate(320 320)"><rect class="edge" x="10" y="13" width="60" height="60" rx="14"/><rect x="10" y="8" width="60" height="60" rx="14"/><text x="40" y="49">7</text></g>
+    <g class="own" transform="translate(400 320)"><rect class="edge" x="10" y="13" width="60" height="60" rx="14"/><rect x="10" y="8" width="60" height="60" rx="14"/><text x="40" y="49">4</text></g>
+    <g class="own" transform="translate(480 320)"><rect class="edge" x="10" y="13" width="60" height="60" rx="14"/><rect x="10" y="8" width="60" height="60" rx="14"/><text x="40" y="49">7</text></g>
+    <g class="own" transform="translate(560 320)"><rect class="edge" x="10" y="13" width="60" height="60" rx="14"/><rect x="10" y="8" width="60" height="60" rx="14"/><text x="40" y="49">5</text></g>
+    <g class="rival" transform="translate(640 320)"><rect class="edge" x="10" y="13" width="60" height="60" rx="14"/><rect x="10" y="8" width="60" height="60" rx="14"/><text x="40" y="49">4</text></g>
+    <g class="own" transform="translate(160 400)"><rect class="edge" x="10" y="13" width="60" height="60" rx="14"/><rect x="10" y="8" width="60" height="60" rx="14"/><text x="40" y="49">3</text></g>
+    <g class="own" transform="translate(240 400)"><rect class="edge" x="10" y="13" width="60" height="60" rx="14"/><rect x="10" y="8" width="60" height="60" rx="14"/><text x="40" y="49">3</text></g>
+    <g class="own" transform="translate(400 400)"><rect class="edge" x="10" y="13" width="60" height="60" rx="14"/><rect x="10" y="8" width="60" height="60" rx="14"/><text x="40" y="49">2</text></g>
+    <g class="own" transform="translate(480 400)"><rect class="edge" x="10" y="13" width="60" height="60" rx="14"/><rect x="10" y="8" width="60" height="60" rx="14"/><text x="40" y="49">8</text></g>
+    <g class="own" transform="translate(560 400)"><rect class="edge" x="10" y="13" width="60" height="60" rx="14"/><rect x="10" y="8" width="60" height="60" rx="14"/><text x="40" y="49">B</text></g>
+    <g class="own" transform="translate(640 400)"><rect class="edge" x="10" y="13" width="60" height="60" rx="14"/><rect x="10" y="8" width="60" height="60" rx="14"/><text x="40" y="49">B</text></g>
+    </svg>
+  </div>
+</a>
 
+<a class="tile lead light" href="https://wca4kids.org/dashboards/">
+  <div class="text">
+    <h3>Public dashboards for Westchester Children’s Association</h3>
+    <p>One covers the county’s children, and one covers school suspensions. Anyone can look up their own town or school district.</p>
+    <div class="foot"><span>Open the dashboards</span><span>JavaScript</span></div>
+  </div>
+  <div class="pic">
+    <img src="assets/img/wca-dashboards.webp" alt="The Data Bulletin dashboard: a map of child poverty across Westchester beside a line chart of the county and New York State" width="1595" height="770" loading="lazy">
+  </div>
+</a>
 
-    <!-- Projects Section -->
-    <section class="projects-section">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-label">Featured Work</span>
-          <h2 class="section-title">Projects</h2>
-          <p class="section-subtitle">A collection of data science and machine learning projects focused on education technology and predictive analytics.</p>
-      </div>
+<a class="tile card" href="projects/sat-practice-exams.html">
+  <div class="pic">
+    <img src="assets/img/sat-practice-exams.webp" alt="A heatmap of three SAT modules, with one bar for each of the 27 questions" width="880" height="560" loading="lazy">
+  </div>
+  <div class="text">
+    <h3>SAT practice exams</h3>
+    <p>Finds patterns in SAT practice exams and builds new ones.</p>
+    <div class="foot"><span>See how it works</span><span>Python</span></div>
+  </div>
+</a>
 
-        <!-- Bento Grid Layout -->
-        <div class="bento-grid">
-          
-          <!-- Featured Project (Large) -->
-          <article class="bento-item bento-featured" id="proj1">
-            <a href="https://spiffy-zuccutto-9f6d72.netlify.app" target="_blank" rel="noopener noreferrer">
-              <div class="bento-image-wrapper">
-                <img src="images/projects/surprisal_heatmap_qn_module_type.png" alt="SAT Exam Analysis Heatmap">
-                <div class="bento-overlay"></div>
-                <div class="image-preview">
-                  <img src="images/projects/surprisal_heatmap_qn_module_type.png" alt="SAT Exam Analysis Heatmap - Full View">
-                </div>
-                <span class="preview-hint">Hover for full image</span>
-              </div>
-              <div class="bento-content">
-                <div class="bento-tags">
-                  <span class="tag">Python</span>
-                  <span class="tag">MILP</span>
-                  <span class="tag">Data Visualization</span>
-                </div>
-                <h3 class="bento-title">Generating SAT Practice Exams</h3>
-                <p class="bento-description">
-                  Deconstructed the statistical structure of College Board SAT practice exams to reveal predictable patterns. Built an algorithm using Mixed Integer Linear Programming to generate up to 500 million unique practice exams.
-                </p>
-                <div class="bento-links">
-                  <span class="bento-cta">
-                    <span>View Dashboard</span>
-                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                      <path d="M5 12h14M12 5l7 7-7 7"/>
-                    </svg>
-                  </span>
-              </div>
-            </div>
-          </a>
-          </article>
-          
-          
-          <!-- Project 2 -->
-          <article class="bento-item bento-wide" id="proj7">
-            <a href="http://wca-dash-env.eba-aauyqeh9.us-east-1.elasticbeanstalk.com" target="_blank" rel="noopener noreferrer">
-              <div class="bento-image-wrapper">
-                <img src="images/projects/wca_project.png" alt="Westchester County Education Analysis Dashboard">
-                <div class="bento-overlay"></div>
-                <div class="image-preview">
-                  <img src="images/projects/wca_project.png" alt="Westchester County Education Analysis Dashboard - Full View">
-                </div>
-                <span class="preview-hint">Hover for full image</span>
-              </div>
-              <div class="bento-content">
-                <div class="bento-tags">
-                  <span class="tag">Python</span>
-                  <span class="tag">Dash/Plotly</span>
-                  <span class="tag">Geo-Spatial</span>
-                </div>
-                <h3 class="bento-title">Analyzing Westchester County Education & Socio-Economic Outcomes</h3>
-                <p class="bento-description">
-                  Interactive dashboard exploring correlations between socioeconomic factors and educational outcomes across 40+ municipalities using statistical analysis and choropleth maps.
-                </p>
-                <div class="bento-links">
-                  <span class="bento-cta">
-                    <span>View Dashboard</span>
-                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                      <path d="M5 12h14M12 5l7 7-7 7"/>
-                    </svg>
-                  </span>
-              </div>
-            </div>
-          </a>
-          </article>          
+<a class="tile card" href="projects/income-and-schools.html">
+  <div class="pic">
+    <img src="assets/img/income-and-schools.webp" alt="A map of Westchester shaded by household income, beside a chart where grade 3 scores rise with income" width="880" height="560" loading="lazy">
+  </div>
+  <div class="text">
+    <h3>Income and schools</h3>
+    <p>Compares income with school outcomes across Westchester.</p>
+    <div class="foot"><span>See how it works</span><span>Python, Dash</span></div>
+  </div>
+</a>
 
-        <!-- Project 3 -->
-          <article class="bento-item bento-wide" id="proj4">
-            <a href="./embedding_project.html">
-              <div class="bento-image-wrapper">
-                <img src="images/projects/embedding_projection.png" alt="SAT Embedding Analysis t-SNE">
-                <div class="bento-overlay"></div>
-                <div class="image-preview">
-                  <img src="images/projects/embedding_projection.png" alt="SAT Embedding Analysis t-SNE - Full View">
-        </div>
-                <span class="preview-hint">Hover for full image</span>
-              </div>
-              <div class="bento-content">
-                <div class="bento-tags">
-                  <span class="tag">t-SNE</span>
-                  <span class="tag">Embeddings</span>
-                  <span class="tag">NLP</span>
-                </div>
-                <h3 class="bento-title">Analyzing Embedding Representations of SAT Math Problems</h3>
-                <p class="bento-description">
-                  Investigating how well semantic embeddings of SAT Math problems reflect known labels like skill, domain, and difficulty using homogeneity analysis.
-                </p>
-                <div class="bento-links">
-                  <span class="bento-cta">
-                    <span>View Full Analysis</span>
-                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                      <path d="M5 12h14M12 5l7 7-7 7"/>
-                    </svg>
-                  </span>
-              </div>
-            </div>
-          </a>
-          </article>
-        
+<a class="tile card" href="projects/sat-embeddings.html">
+  <div class="pic">
+    <img src="assets/img/sat-embeddings.webp" alt="A map of 1,275 SAT math problems, colored by topic. Problems about the same topic sit close together." width="880" height="560" loading="lazy">
+  </div>
+  <div class="text">
+    <h3>How AI sees math problems</h3>
+    <p>Tests what a language model picks up about SAT math.</p>
+    <div class="foot"><span>See how it works</span><span>Python</span></div>
+  </div>
+</a>
 
+<a class="tile card" href="projects/sat-recommender.html">
+  <div class="pic">
+    <svg class="problems" viewBox="0 0 440 280" role="img" aria-label="Fifteen math problems on game pieces, with three picked out in orange">
+      <g><rect class="edge" x="16" y="30" width="72" height="66" rx="16"/><rect class="face" x="16" y="24" width="72" height="66" rx="16"/><text x="52" y="65">x²</text></g>
+      <g class="hop pick" style="animation-delay: 0.0s"><rect class="edge" x="100" y="30" width="72" height="66" rx="16"/><rect class="face" x="100" y="24" width="72" height="66" rx="16"/><text x="136" y="65">x + 4</text></g>
+      <g><rect class="edge" x="184" y="30" width="72" height="66" rx="16"/><rect class="face" x="184" y="24" width="72" height="66" rx="16"/><text x="220" y="65">40%</text></g>
+      <g><rect class="edge" x="268" y="30" width="72" height="66" rx="16"/><rect class="face" x="268" y="24" width="72" height="66" rx="16"/><text x="304" y="65">½</text></g>
+      <g><rect class="edge" x="352" y="30" width="72" height="66" rx="16"/><rect class="face" x="352" y="24" width="72" height="66" rx="16"/><text x="388" y="65">90°</text></g>
+      <g><rect class="edge" x="16" y="110" width="72" height="66" rx="16"/><rect class="face" x="16" y="104" width="72" height="66" rx="16"/><text x="52" y="145">3 : 5</text></g>
+      <g><rect class="edge" x="100" y="110" width="72" height="66" rx="16"/><rect class="face" x="100" y="104" width="72" height="66" rx="16"/><text x="136" y="145">r²</text></g>
+      <g><rect class="edge" x="184" y="110" width="72" height="66" rx="16"/><rect class="face" x="184" y="104" width="72" height="66" rx="16"/><text x="220" y="145">6x</text></g>
+      <g class="hop pick" style="animation-delay: 0.1s"><rect class="edge" x="268" y="110" width="72" height="66" rx="16"/><rect class="face" x="268" y="104" width="72" height="66" rx="16"/><text x="304" y="145">x − 8</text></g>
+      <g><rect class="edge" x="352" y="110" width="72" height="66" rx="16"/><rect class="face" x="352" y="104" width="72" height="66" rx="16"/><text x="388" y="145">¾</text></g>
+      <g><rect class="edge" x="16" y="190" width="72" height="66" rx="16"/><rect class="face" x="16" y="184" width="72" height="66" rx="16"/><text x="52" y="225">5²</text></g>
+      <g><rect class="edge" x="100" y="190" width="72" height="66" rx="16"/><rect class="face" x="100" y="184" width="72" height="66" rx="16"/><text x="136" y="225">15%</text></g>
+      <g class="hop pick" style="animation-delay: 0.2s"><rect class="edge" x="184" y="190" width="72" height="66" rx="16"/><rect class="face" x="184" y="184" width="72" height="66" rx="16"/><text x="220" y="225">y = 3</text></g>
+      <g><rect class="edge" x="268" y="190" width="72" height="66" rx="16"/><rect class="face" x="268" y="184" width="72" height="66" rx="16"/><text x="304" y="225">7x</text></g>
+      <g><rect class="edge" x="352" y="190" width="72" height="66" rx="16"/><rect class="face" x="352" y="184" width="72" height="66" rx="16"/><text x="388" y="225">1 : 4</text></g>
+    </svg>
+  </div>
+  <div class="text">
+    <h3>SAT problem recommender</h3>
+    <p>Suggests what a student should practice next.</p>
+    <div class="foot"><span>See how it works</span><span>TensorFlow</span></div>
+  </div>
+</a>
 
-        <!-- Project 4 -->
-          <article class="bento-item" id="proj3">
-            <a href="https://github.com/brandonnassir/Predictive_Policing_Model" target="_blank" rel="noopener noreferrer">
-              <div class="bento-image-wrapper">
-                <img src="images/projects/crime_heatmap.jpg" alt="LA Crime Heatmap">
-                <div class="bento-overlay"></div>
-                <div class="image-preview">
-                  <img src="images/projects/crime_heatmap.jpg" alt="LA Crime Heatmap - Full View">
-                </div>
-                <span class="preview-hint">Hover for full image</span>
-              </div>
-              <div class="bento-content">
-                <div class="bento-tags">
-                  <span class="tag">LSTM</span>
-                  <span class="tag">Geo-Spatial</span>
-                </div>
-                <h3 class="bento-title">Predicting Crime in Los Angeles</h3>
-                <p class="bento-description">
-                  LSTM model predicting when and where crime will most likely occur in the City of Los Angeles.
-                </p>
-                <div class="bento-links">
-                  <span class="bento-cta">
-                    <span>Explore Project</span>
-                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                      <path d="M5 12h14M12 5l7 7-7 7"/>
-                    </svg>
-                  </span>
-              </div>
-            </div>
-          </a>
-          </article>
+<a class="tile card" href="projects/sat-question-generator.html">
+  <div class="pic">
+    <svg class="equations" viewBox="0 0 440 280" role="img" aria-label="Three equations with the same shape. The numbers sit on game pieces and change from one to the next.">
+      <g class="pop one" style="animation-delay: 0.00s"><rect class="edge" x="48" y="28" width="62" height="62" rx="15"/><rect class="face" x="48" y="22" width="62" height="62" rx="15"/><text x="79" y="65">3</text><text class="sign" x="128" y="65">x</text><text class="sign" x="164" y="65">+</text><rect class="edge" x="188" y="28" width="62" height="62" rx="15"/><rect class="face" x="188" y="22" width="62" height="62" rx="15"/><text x="219" y="65">5</text><text class="sign" x="278" y="65">=</text><rect class="edge" x="304" y="28" width="84" height="62" rx="15"/><rect class="face" x="304" y="22" width="84" height="62" rx="15"/><text x="346" y="65">20</text></g>
+      <g class="pop two" style="animation-delay: 0.12s"><rect class="edge" x="48" y="112" width="62" height="62" rx="15"/><rect class="face" x="48" y="106" width="62" height="62" rx="15"/><text x="79" y="149">4</text><text class="sign" x="128" y="149">x</text><text class="sign" x="164" y="149">+</text><rect class="edge" x="188" y="112" width="62" height="62" rx="15"/><rect class="face" x="188" y="106" width="62" height="62" rx="15"/><text x="219" y="149">7</text><text class="sign" x="278" y="149">=</text><rect class="edge" x="304" y="112" width="84" height="62" rx="15"/><rect class="face" x="304" y="106" width="84" height="62" rx="15"/><text x="346" y="149">31</text></g>
+      <g class="pop three" style="animation-delay: 0.24s"><rect class="edge" x="48" y="196" width="62" height="62" rx="15"/><rect class="face" x="48" y="190" width="62" height="62" rx="15"/><text x="79" y="233">6</text><text class="sign" x="128" y="233">x</text><text class="sign" x="164" y="233">−</text><rect class="edge" x="188" y="196" width="62" height="62" rx="15"/><rect class="face" x="188" y="190" width="62" height="62" rx="15"/><text x="219" y="233">2</text><text class="sign" x="278" y="233">=</text><rect class="edge" x="304" y="196" width="84" height="62" rx="15"/><rect class="face" x="304" y="190" width="84" height="62" rx="15"/><text x="346" y="233">40</text></g>
+    </svg>
+  </div>
+  <div class="text">
+    <h3>SAT question generator</h3>
+    <p>Writes new math questions with a fine-tuned model.</p>
+    <div class="foot"><span>See how it works</span><span>OpenAI API</span></div>
+  </div>
+</a>
 
-          <!-- Project 5 (Wide) -->
-          <article class="bento-item" id="proj2">
-            <a href="https://github.com/brandonnassir/SAT_Problem_Reccomender_System" target="_blank" rel="noopener noreferrer">
-              <div class="bento-image-wrapper">
-                <img src="images/projects/matrix.png" alt="SAT Recommendation Matrix">
-                <div class="bento-overlay"></div>
-                <div class="image-preview">
-                  <img src="images/projects/matrix.png" alt="SAT Recommendation Matrix - Full View">
-                </div>
-                <span class="preview-hint">Hover for full image</span>
-              </div>
-              <div class="bento-content">
-                <div class="bento-tags">
-                  <span class="tag">TensorFlow</span>
-                  <span class="tag">Rec Systems</span>
-                </div>
-                <h3 class="bento-title">SAT Problem Recommendation System</h3>
-                <p class="bento-description">
-                  Content-based filtering algorithm with TensorFlow to recommend SAT problems based on diagnostic exam results.
-                </p>
-                <div class="bento-links">
-                  <span class="bento-cta">
-                    <span>View on GitHub</span>
-                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                      <path d="M5 12h14M12 5l7 7-7 7"/>
-                    </svg>
-                  </span>
-              </div>
-            </div>
-          </a>
-          </article>
+<a class="tile card" href="projects/la-crime.html">
+  <div class="pic">
+    <img src="assets/img/la-crime.webp" alt="A dot map of crime reports in Los Angeles, brightest around downtown" width="880" height="560" loading="lazy">
+  </div>
+  <div class="text">
+    <h3>Crime in Los Angeles</h3>
+    <p>Predicts when and where crime reports are most likely.</p>
+    <div class="foot"><span>See how it works</span><span>TensorFlow</span></div>
+  </div>
+</a>
 
-        <!-- Project 6 -->
-          <article class="bento-item" id="proj5">
-            <a href="./sat_problems_evolution.html" target="_blank" rel="noopener noreferrer">
-              <div class="bento-image-wrapper">
-                <img src="images/projects/problem_evolution.png" alt="SAT Problem Generation">
-                <div class="bento-overlay"></div>
-                <div class="image-preview">
-                  <img src="images/projects/problem_evolution.png" alt="SAT Problem Generation - Full View">
-                </div>
-                <span class="preview-hint">Hover for full image</span>
-              </div>
-              <div class="bento-content">
-                <div class="bento-tags">
-                  <span class="tag">Fine-Tuning</span>
-                  <span class="tag">OpenAI API</span>
-                </div>
-                <h3 class="bento-title">Generating SAT Math Questions</h3>
-                <p class="bento-description">
-                  System to generate SAT questions using LLMs with statistical analysis on core problem features.
-                </p>
-                <div class="bento-links">
-                  <span class="bento-cta">
-                    <span>See Visualization</span>
-                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                      <path d="M5 12h14M12 5l7 7-7 7"/>
-                    </svg>
-                  </span>
-              </div>
-            </div>
-          </a>
-          </article>
+<a class="tile card" href="projects/nyc-speed-bumps.html">
+  <div class="pic">
+    <img src="assets/img/nyc-speed-bumps.webp" alt="A map of Brooklyn and lower Manhattan with speed bump streets in orange" width="880" height="560" loading="lazy">
+    <span class="credit">© Mapbox © OpenStreetMap</span>
+  </div>
+  <div class="text">
+    <h3>NYC speed bumps</h3>
+    <p>Compares crashes before and after speed bumps went in.</p>
+    <div class="foot"><span>See how it works</span><span>Alteryx</span></div>
+  </div>
+</a>
 
-          <!-- Project 7 -->
-          <article class="bento-item" id="proj6">
-            <a href="Speed%20Bump%20Analysis.pdf" target="_blank" rel="noopener noreferrer">
-              <div class="bento-image-wrapper">
-                <img src="images/projects/speedbumbs_zoom1.png" alt="NYC Speed Bump Analysis">
-                <div class="bento-overlay"></div>
-                <div class="image-preview">
-                  <img src="images/projects/speedbumbs_zoom1.png" alt="NYC Speed Bump Analysis - Full View">
-                </div>
-                <span class="preview-hint">Hover for full image</span>
-              </div>
-              <div class="bento-content">
-                <div class="bento-tags">
-                  <span class="tag">Alteryx</span>
-                  <span class="tag">Geo-Spatial</span>
-                </div>
-                <h3 class="bento-title">Speed Bump Effectiveness in NYC</h3>
-                <p class="bento-description">
-                  2024 Alteryx Datathon qualifying project analyzing crash data trends before and after speed bump installation.
-                </p>
-                <div class="bento-links">
-                  <span class="bento-cta">
-                    <span>Read Report</span>
-                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                      <path d="M5 12h14M12 5l7 7-7 7"/>
-                    </svg>
-                  </span>
-              </div>
-            </div>
-          </a>
-          </article>
+<div class="about" id="about">
+  <img src="assets/img/headshot.webp" alt="Brandon smiling in a navy striped polo, in a sunny park" width="400" height="400" loading="lazy">
+  <div>
+    <h2>About me</h2>
+    <p>I’m the Data Analyst/Storyteller at Westchester Children’s Association, and I’m working on a master’s in data science at UT Austin. I studied physics at Binghamton University, and I’ve tutored math and science for several years.</p>
+  </div>
+</div>
+</div>
+</section>
 
+<section class="skills" aria-label="Skills">
+  <div><h2>AI systems</h2><p>Agents, workflow automation, API integrations, prompt design, evaluation</p></div>
+  <div><h2>Data science</h2><p>Machine learning, statistics, causal inference, <span class="keep">fine-tuning</span></p></div>
+  <div><h2>Software</h2><p>Python, SQL, R, JavaScript, React, PostgreSQL, AWS, Docker</p></div>
+</section>
+</main>
 
-        </div> <!-- end .bento-grid -->
-        </div>
-    </section>
-
-    <!-- Skills & Tools -->
-    <div class="container mb-5">
-      <h2 class="mb-4" style="font-family:'Georgia';"><strong>Skills</strong></h2>
-      
-      <div class="row">
-        
-        <!-- Column 1: Data Science -->
-        <div class="col-md-4 mb-4 text-center">
-          <h3 style="font-family:'Georgia';"><strong>Data Science</strong></h3>
-          <div class="mt-3">
-            <img height="40" alt="Scikit-Learn" src="images/icons/sklearn.png"/>
-            <img height="40" alt="TensorFlow" src="images/icons/TensorFlow_logo.png"/>
-            <img height="40" alt="MATLAB" src="images/icons/Matlab.png"/>
-          </div>
-        </div>
-        
-        <!-- Column 2: Tools -->
-        <div class="col-md-4 mb-4 text-center">
-          <h3 style="font-family:'Georgia';"><strong>Languages</strong></h3>
-          <div class="mt-3">
-            <img height="40" alt="Python" src="images/icons/python.png"/>
-            <img height="40" alt="R" src="images/icons/R.png"/>
-            <img height="40" alt="sql" src="images/icons/sql.png"/>
-            <img height="40" alt="JavaScript" src="images/icons/JavaScript-logo.png"/>
-            <img height="40" alt="html" src="images/icons/html.png"/>
-          </div>
-        </div>
-        
-        <!-- Column 3: Certifications -->
-        <div class="col-md-4 mb-4 text-center">
-          <h3 style="font-family:'Georgia';"><strong>Certifications</strong></h3>
-          <div class="mt-3" style="display: flex; justify-content: center; gap: 15px; align-items: center;">
-            <a href="https://www.coursera.org/specializations/machine-learning-introduction" target="_blank" title="Machine Learning Specialization">
-              <img height="40" alt="Machine Learning Specialization" src="images/icons/Specialization-logo.png"/>
-            </a>
-            <a href="https://www.coursera.org/specializations/deep-learning" target="_blank" title="Deep Learning Specialization">
-              <img height="40" alt="Deep Learning Specialization" src="images/icons/Specialization-logo-2.png"/>
-            </a>
-          </div>
-        </div>
-        
-      </div>
-    </div>
-
-    <!-- Footer -->
-    
-  </main>
-
-  <!-- Bento Grid Animation Script -->
-  <script>
-    // Intersection Observer for staggered reveal animation
-    document.addEventListener('DOMContentLoaded', function() {
-      const bentoItems = document.querySelectorAll('.bento-item');
-      
-      const observerOptions = {
-        threshold: 0.1,
-        rootMargin: '0px 0px -50px 0px'
-      };
-      
-      const observer = new IntersectionObserver((entries) => {
-        entries.forEach((entry, index) => {
-          if (entry.isIntersecting) {
-            // Add staggered delay based on index
-            setTimeout(() => {
-              entry.target.classList.add('revealed');
-            }, index * 100);
-            observer.unobserve(entry.target);
-          }
-        });
-      }, observerOptions);
-      
-      bentoItems.forEach(item => {
-        observer.observe(item);
-      });
-    });
-  </script>
-  
-  <!-- Mobile Menu Toggle Script -->
-  <script>
-    function toggleMobileMenu() {
-      const sidebar = document.querySelector('.sidebar');
-      sidebar.classList.toggle('mobile-active');
-    }
-    
-    // Close mobile menu when clicking outside
-    document.addEventListener('click', function(event) {
-      const sidebar = document.querySelector('.sidebar');
-      const toggle = document.querySelector('.mobile-menu-toggle');
-      
-      if (!sidebar.contains(event.target) && !toggle.contains(event.target)) {
-        sidebar.classList.remove('mobile-active');
-      }
-    });
-  </script>
-
-  <!-- Auto Year Script -->
-  <script>
-    let date = new Date();
-    let thisyear = date.getFullYear();
-    document.getElementById("year").innerHTML = thisyear;
-  </script>
-
-  <!-- Bootstrap JS Bundle -->
-  <script 
-    src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js" 
-    integrity="sha384-kenU1KFdBIe4zVF0s0G1M5b4hcpxyD9F7jL+jjXkk+Q2h455rYXK/7HAuoJl+0I4" 
-    crossorigin="anonymous">
-  </script>
+<footer class="contact" id="contact">
+  <div>
+    <h2>Get in touch</h2>
+    <p>I’m open to new roles, projects and tutoring. I work at Westchester Children’s Association, but this site is my own and doesn’t speak for WCA.</p>
+  </div>
+  <div class="row">
+    <a class="btn" href="mailto:brandon.nassir23@gmail.com">Email me</a>
+    <a class="btn quiet" href="https://www.linkedin.com/in/brandon-washington-278a79253/">LinkedIn</a>
+    <a class="btn quiet" href="https://github.com/brandonnassir">GitHub</a>
+  </div>
+</footer>
+</div>
+</div>
 </body>
 </html>
